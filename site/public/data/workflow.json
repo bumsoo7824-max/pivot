@@ -138,22 +138,38 @@
     "니치 B2B 산업뉴스 7건에 대한 별도 소스 카테고리 검토 여부 결정",
     "발표자료에 naver+google 결합·신호등 3단계 반영"
   ],
-  "generated_at": "2026-12-02T20:10:01+00:00",
+  "generated_at": "2026-12-03T09:49:06+00:00",
   "source": "supply_pivot_v2 세션(2026-09-25) — build_static_data.py(기존 9개 JSON)와 독립",
   "live": {
-    "as_of": "2026-12-02",
-    "generated_at": "2026-12-02T20:10:01+00:00",
+    "as_of": "2026-12-03",
+    "generated_at": "2026-12-03T09:49:06+00:00",
     "cumulative": {
-      "total_events": 30683,
-      "total_relevant": 17465,
-      "total_candidate": 3599
+      "total_events": 31119,
+      "total_relevant": 17764,
+      "total_candidate": 3634
     },
     "today": {
-      "new_events": 557,
-      "new_relevant": 418,
-      "new_candidate": 80
+      "new_events": 436,
+      "new_relevant": 299,
+      "new_candidate": 35
     },
     "last_runs": [
+      {
+        "run_at": "2026-12-03 09:49",
+        "source": "google",
+        "fetched": 252,
+        "new": 184,
+        "new_relevant": 110,
+        "err": null
+      },
+      {
+        "run_at": "2026-12-03 09:47",
+        "source": "naver",
+        "fetched": 482,
+        "new": 252,
+        "new_relevant": 189,
+        "err": null
+      },
       {
         "run_at": "2026-12-02 20:10",
         "source": "google",
@@ -176,22 +192,6 @@
         "fetched": 185,
         "new": 130,
         "new_relevant": 92,
-        "err": null
-      },
-      {
-        "run_at": "2026-12-02 05:22",
-        "source": "naver",
-        "fetched": 544,
-        "new": 235,
-        "new_relevant": 188,
-        "err": null
-      },
-      {
-        "run_at": "2026-12-01 14:21",
-        "source": "google",
-        "fetched": 181,
-        "new": 93,
-        "new_relevant": 93,
         "err": null
       }
     ]
