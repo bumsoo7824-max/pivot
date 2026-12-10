@@ -1,17 +1,33 @@
 {
-  "as_of": "2026-12-09",
-  "generated_at": "2026-12-09T23:04:33+00:00",
+  "as_of": "2026-12-10",
+  "generated_at": "2026-12-10T13:04:33+00:00",
   "cumulative": {
-    "total_events": 33910,
-    "total_relevant": 19426,
-    "total_candidate": 3898
+    "total_events": 34369,
+    "total_relevant": 19769,
+    "total_candidate": 3937
   },
   "today": {
-    "new_events": 623,
-    "new_relevant": 451,
-    "new_candidate": 68
+    "new_events": 459,
+    "new_relevant": 343,
+    "new_candidate": 39
   },
   "last_runs": [
+    {
+      "run_at": "2026-12-10 13:04",
+      "source": "google",
+      "fetched": 267,
+      "new": 176,
+      "new_relevant": 128,
+      "err": null
+    },
+    {
+      "run_at": "2026-12-10 13:03",
+      "source": "naver",
+      "fetched": 762,
+      "new": 283,
+      "new_relevant": 215,
+      "err": null
+    },
     {
       "run_at": "2026-12-09 23:04",
       "source": "google",
@@ -34,22 +50,6 @@
       "fetched": 268,
       "new": 166,
       "new_relevant": 110,
-      "err": null
-    },
-    {
-      "run_at": "2026-12-09 09:43",
-      "source": "naver",
-      "fetched": 639,
-      "new": 336,
-      "new_relevant": 261,
-      "err": null
-    },
-    {
-      "run_at": "2026-12-08 20:01",
-      "source": "naver",
-      "fetched": 564,
-      "new": 43,
-      "new_relevant": 24,
       "err": null
     }
   ]
