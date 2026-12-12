@@ -1,8 +1,575 @@
 {
  "as_of": "2026-12-12",
- "generated_at": "2026-12-12T01:08:13.601529+00:00",
- "count": 77,
+ "generated_at": "2026-12-12T13:45:57.927262+00:00",
+ "count": 158,
  "events": [
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 22:34",
+   "title": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락",
+   "url": "http://www.breaknews.com/1259424",
+   "disrupt": "관세;생산 중단",
+   "materials": "금;반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 22:00",
+   "title": "화웨이, 어센드 앞세워 AI 반도체 시장 공략…엔비디아와 경쟁 구도 주...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=851463",
+   "disrupt": "수출 제한",
+   "materials": "반도체;방향",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 21:55",
+   "title": "美 '독감 대유행' 이란에 최대 4000억 의약품 지원 제안…혁명수비대 \"모...",
+   "url": "https://www.fnnews.com/news/202612122151468976",
+   "disrupt": "",
+   "materials": "선박;의약품",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 21:38",
+   "title": "\"이란 혁명수비대, 美 의약품 지원 제안 모욕적이라며 거부\"",
+   "url": "https://www.news1.kr/world/usa-canada/6384850",
+   "disrupt": "",
+   "materials": "선박;의약품",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 21:16",
+   "title": "이란 전쟁 완화 기대감에 12월11일 국제유가 하락",
+   "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230559",
+   "disrupt": "",
+   "materials": "석유",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 21:15",
+   "title": "\"한국이 싼 중국산 부품 써서 세탁\"…'콕 집어' 비판 대체 왜",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120044&t=NN",
+   "disrupt": "수출통제",
+   "materials": "공정",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 21:06",
+   "title": "기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수",
+   "url": "http://sateconomy.co.kr/news/view/1065614536546277",
+   "disrupt": "관세;수출 제한",
+   "materials": "강판;전자;철강",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 21:02",
+   "title": "트럼프 반도체 사업 연 매출 10억 유로 이상 - ②",
+   "url": "https://www.mfgkr.com/news/articleView.html?idxno=28590",
+   "disrupt": "가동 중단;생산 중단",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 20:25",
+   "title": "핵심 광물 확보 전쟁…폐자원까지 '빗장'",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890038&plink=ORI&cooper=NAVER",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "광물;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 20:03",
+   "title": "[2027 글로벌 시장] 달러와 금, 유가 향방은…연준과 이란이 답하라",
+   "url": "https://www.newspim.com/news/view/20261211000520",
+   "disrupt": "봉쇄",
+   "materials": "금",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 19:32",
+   "title": "\"미, 이란에 인도적 지원 제안...이란 '모욕적' 거부\"",
+   "url": "https://www.ytn.co.kr/_ln/0104_202612121932205391",
+   "disrupt": "",
+   "materials": "선박",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 19:26",
+   "title": "의약품 가격 500% 치솟은 이란, 美 인도적 지원 제안에 \"모욕\" 거부",
+   "url": "https://www.goodnews1.com/news/articleView.html?idxno=467376",
+   "disrupt": "",
+   "materials": "선박;의약품",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 19:22",
+   "title": "알몬티, 영월 상동 텅스텐광산 2단계 증설 착수…연간 원광 120만t 처리...",
+   "url": "https://www.g-enews.com/view.php?ud=202612121917285719ea14faf6f5_1",
+   "disrupt": "공급망 안전",
+   "materials": "텅스텐;텅스텐광",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 17:20",
+   "title": "미국, 이란에 의약품 인도적 지원 제안했지만…이란 즉각 거부",
+   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236026",
+   "disrupt": "",
+   "materials": "선박;의약품",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 17:01",
+   "title": "악시오스 \"美, 이란에 의약품 지원 제안…이란 즉시 거부\"",
+   "url": "https://biz.sbs.co.kr/article_hub/20000352384?division=NAVER",
+   "disrupt": "",
+   "materials": "선박;의약품",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 17:00",
+   "title": "엔비디아, 해외 클라우드업체에 AI 칩 판매 대신 임대…사업모델 전환",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681196",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 16:59",
+   "title": "\"미국의 의약품 인도적 지원 제안에…이란, 모욕적이라며 거부\"",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889971&plink=ORI&cooper=NAVER",
+   "disrupt": "",
+   "materials": "선박;의약품",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 16:58",
+   "title": "의약품값 500% 치솟자 지원 제안한 美…이란 “모욕적” 거절",
+   "url": "https://www.mk.co.kr/article/12232680",
+   "disrupt": "",
+   "materials": "선박;의약품",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 16:42",
+   "title": "전국 주유소 기름값 30주째 하락… 휘발유 1852원·경유 1840원",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3456963",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 16:41",
+   "title": "\"美, 이란에 의약품 인도적 지원 제안…이란 '모욕적' 거부\"",
+   "url": "https://www.yna.co.kr/view/AKR20261212038600009?input=1195m",
+   "disrupt": "",
+   "materials": "선박;의약품",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 16:16",
+   "title": "전국 휘발유 값 30주째 하락세…평균 1852.2원 기록",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306504",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 16:01",
+   "title": "미국 상무부, 양자 컴퓨팅·첨단 반도체 일부 품목 수출 허가한다",
+   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236017",
+   "disrupt": "수출 통제;수출 허가;수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 15:48",
+   "title": "13차 석유 최고가격 리터당 60원 인하… 수출 허용한도도 확대",
+   "url": "https://www.mtnews.net/news/articleView.html?idxno=26816",
+   "disrupt": "",
+   "materials": "석유;선박",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 15:00",
+   "title": "패션과 빅테크의 만남…삼성 AI 안경 한·미 동시 출시",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/12/11/0010",
+   "disrupt": "생산 중단",
+   "materials": "공정;반도체;아연;포석;황산",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 14:54",
+   "title": "'13차 석유제품 최고 가격' ℓ당 60원 '인하'",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306890",
+   "disrupt": "",
+   "materials": "석유;선박;유지",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 14:52",
+   "title": "中 연구진 \"세계 희토류 90% 중국에 매장\"…美 추정치 웃돌아",
+   "url": "https://www.newsis.com/view/NISX20261212_0003906381",
+   "disrupt": "생산 중단",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 14:44",
+   "title": "[데일리NK 창간 20주년] 한 해 한 해 쌓인 20년의 기록",
+   "url": "https://www.dailynk.com/20261212-1",
+   "disrupt": "공급망 안전;차단",
+   "materials": "금",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 14:04",
+   "title": "주유소 기름값 30주째 하락…서울 1800원대",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734452",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 14:02",
+   "title": "中연구진 \"中희토류 매장량 전 세계 90%\"…美추정치 상회",
+   "url": "https://biz.sbs.co.kr/article_hub/20000352374?division=NAVER",
+   "disrupt": "생산 중단",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 13:54",
+   "title": "중국 연구진 \"중국 희토류 매장량 전 세계 90%\"...미 추정치 웃돌아",
+   "url": "https://www.ytn.co.kr/_ln/0104_202612121354162030",
+   "disrupt": "생산 중단",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 13:38",
+   "title": "시진핑 13일 마이애미 방문, 트럼프는 “휴전 연장” 장담했지만 중국은...",
+   "url": "https://www.wikitree.co.kr/articles/1182656",
+   "disrupt": "관세;수출 통제;수출통제",
+   "materials": "반도체;주석;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 13:32",
+   "title": "헤지펀드 발 빼는 AIDC, 지출 40% 줄인다는데 [트럼프 스톡커]",
+   "url": "https://www.sedaily.com/article/20125902?ref=naver",
+   "disrupt": "급락;수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 13:23",
+   "title": "[속보] 정청래, 계속되는 마이웨이…靑 중재 나흘만 당 지도부 비판 재...",
+   "url": "https://www.pressian.com/pages/articles/2026121213231021286?utm_source=naver&utm_medium=search",
+   "disrupt": "",
+   "materials": "",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 13:22",
+   "title": "주유소 기름값 30주째 하락…서울 4주 연속 1천800원대",
+   "url": "https://www.gokorea.kr/news/articleView.html?idxno=889040",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 13:14",
+   "title": "인천 주유소 12월 둘째 주 휘발유 평균가 ℓ당 1842.2원… 전주보다 1.1원...",
+   "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043896",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 12:45",
+   "title": "중국 희토류 매장량 세계 90%?…미국 추정치 52%와 큰 차이",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000092624",
+   "disrupt": "생산 중단",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 12:25",
+   "title": "中연구진 \"中희토류 매장량 전 세계 90%\"…美추정치 웃돌아",
+   "url": "https://www.yna.co.kr/view/AKR20261212030600083?input=1195m",
+   "disrupt": "생산 중단",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 12:06",
+   "title": "전국 주유소 기름값 30주 연속 하락",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737086&ref=A",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 12:02",
+   "title": "“산타 랠리 어렵다”…AI 반도체株 급등에도 불안한 이유 [머니+]",
+   "url": "https://www.ekn.kr/web/view.php?key=20261212027102127",
+   "disrupt": "공급 차질;급등",
+   "materials": "반도체;원자재",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 12:01",
+   "title": "美, 양자컴퓨팅·첨단 반도체 수출통제 강화…\"국가안보 위협 차단\"",
+   "url": "https://www.newsis.com/view/NISX20261212_0003906333",
+   "disrupt": "수출통제;차단",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 11:54",
+   "title": "주유소 기름값 30주 연속 하락…서울 휘발유 평균가 ℓ당 1896.2원",
+   "url": "https://www.ddaily.co.kr/page/view/2026121211530338892",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 11:44",
+   "title": "국내 주유소 기름값 30주째 하락…서울 4주 연속 1800원대",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1323925&inflow=N",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 11:40",
+   "title": "휘발유값 30주 연속 하락...서울은 1800원대 유지",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890486",
+   "disrupt": "",
+   "materials": "석유;수송;유지",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 11:26",
+   "title": "김용민發 '우회 파병' 주장에 '종전 등' 핵심 전제 누락…李 \"매우 부적...",
+   "url": "https://www.gobalnews.com/news/articleView.html?idxno=203261",
+   "disrupt": "",
+   "materials": "",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 11:23",
+   "title": "주유소 기름값 30주째 하락...서울 4주 연속 평균 1천800원대",
+   "url": "https://www.ytn.co.kr/_ln/0102_202612121123013300",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 11:22",
+   "title": "한화 루마니아 공장 공정률 90%·이노스페이스 로켓 시험 완료…한국 방...",
+   "url": "https://www.g-enews.com/view.php?ud=202612121118224161fbbec65dfb_1",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "공정",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 11:04",
+   "title": "전국 주유소 기름값 30주째 하락…서울 휘발유 4주 연속 1800원대",
+   "url": "https://www.dailian.co.kr/news/view/1726553/?sc=Naver",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 11:00",
+   "title": "[주간증시] 금리 고비 넘으니 경기 걱정…코스피 반등 열쇠는 'AI 실적'",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821709",
+   "disrupt": "반등;수출 제한",
+   "materials": "금;반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:56",
+   "title": "전국 주유소 기름값 30주 연속 하락...석유 최고가격 60원 인하",
+   "url": "https://www.m-economynews.com/news/article.html?no=74324",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:51",
+   "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889801&plink=ORI&cooper=NAVER",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:50",
+   "title": "전국 주유소 기름값 30주 연속 하락... 정부, 석유 최고가격 60원 인하",
+   "url": "https://vop.co.kr/A00001698022.html",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:46",
+   "title": "국제유가 급락에 미국 항공주 강세…유나이티드·델타항공 주목",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=851343",
+   "disrupt": "강세;급락",
+   "materials": "공업",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:42",
+   "title": "뚝뚝 떨어지는 기름값",
+   "url": "https://magazine.hankyung.com/business/article/202612125645b",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:38",
+   "title": "휘발유·경유·등유 최고가격 60원 내려",
+   "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230558",
+   "disrupt": "",
+   "materials": "석유;선박",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:37",
+   "title": "부산 주유소 휘발유 평균가 ℓ당 1835.8원… 전주보다 0.2원 ↓",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261212.99099003983",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:37",
+   "title": "美, 양자컴퓨팅·첨단 반도체 수출통제 강화…국가안보 이유",
+   "url": "https://www.dailian.co.kr/news/view/1726544/?sc=Naver",
+   "disrupt": "수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:36",
+   "title": "전국 휘발유 평균가 천852.2원...주유소 기름값 30주 연속 하락",
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124368",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:24",
+   "title": "주유소 기름값 30주 연속 하락…서울 4주 연속 평균 1,800원대",
+   "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005982426",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:21",
+   "title": "전국 주유소 기름값 30주 연속 하락…서울 휘발유 4주째 1,800원대",
+   "url": "https://www.ikbc.co.kr/article/view/kbc202612120011",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:20",
+   "title": "한준호 청문회에 진보·보수언론 일제히 비판…\"장관직 수행 어렵다\"",
+   "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339071",
+   "disrupt": "공급망 안전",
+   "materials": "지방",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:16",
+   "title": "[기업人 인터뷰] 전병선 화성산업진흥원장 \"기업이 체감하는 지원으로 ...",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103101",
+   "disrupt": "생산 중단",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:16",
+   "title": "주유소 기름값 30주 연속 하락…서울 휘발윳값 1,896.2원",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737062&ref=A",
+   "disrupt": "",
+   "materials": "석유;수송",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:06",
+   "title": "\"한미동맹의 틀에서 벗어나 자주외교로 민생경제 살려야\"",
+   "url": "http://www.tongilnews.com/news/articleView.html?idxno=218547",
+   "disrupt": "",
+   "materials": "",
+   "status": "NONE"
+  },
   {
    "source": "NAVER",
    "published": "2026-12-12 10:02",
@@ -19,6 +586,15 @@
    "url": "https://www.sedaily.com/article/20125752?ref=naver",
    "disrupt": "공급 차질",
    "materials": "기관;반도체;원자재",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-12 10:00",
+   "title": "고려아연, 조달청과 '민관 공동 비축' 맞손···핵심광물 공급망 안정화...",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=645474",
+   "disrupt": "공급 차질",
+   "materials": "갈륨;게르마늄;광물;아연;인공",
    "status": "RELEVANT"
   },
   {
@@ -274,12 +850,39 @@
    "status": "NONE"
   },
   {
+   "source": "GOOGLE",
+   "published": "2026-12-12 07:51",
+   "title": "메타버스에서 AI·XR 융합으로…한국가상융합디지털산업협회, 가상융합 산업의 패러다임 전환 주도 - 폴리타임즈",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zdWc1em84bUJPNldkRm9VTHBCd3JQR2hvbU9PM1o4WG5VM3RrRWx4OEwzSjZmTG9iQnBXVVl1Y1FMM2s3QmthOWQ5aTQ3ZzVOcVVPMzVJOXhZbDhMWHdJaTBBVVcwc2xUOWdYXw?oc=5",
+   "disrupt": "수출 금지",
+   "materials": "금;메타;반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 07:41",
+   "title": "\"美, 이란에 의약품 인도적 지원 제안…이란 '모욕적' 거부\" - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rNmR1UUlEV3lHZXQ4SkdQdmxMZF8wLXpsNWdVajItTFJyV28wdThkaXFMR0Qzakh0Zy1raXpZQ3gzaXRmY2tPelg1MkpvWWtCaG1BMmJNRFZZMEHSAWBBVV95cUxNRkJ4cGEyLWZITkpmNEpoX19meXZWMjZOSHBuVUxVU2VMUTV2emVJd0hXbVJzYW5ka1ZOOVhtT3hyTjh5cVVGQWtPblRkSHFJSV9jX1VPNlZpamFyTUpOazQ?oc=5",
+   "disrupt": "",
+   "materials": "의약품",
+   "status": "NONE"
+  },
+  {
    "source": "NAVER",
    "published": "2026-12-12 07:36",
    "title": "[인터뷰] 김길수 영월군수 \"천혜의 자연자원 활용하고 양질의 일자리 창...",
    "url": "https://www.newstnt.com/news/articleView.html?idxno=733738",
    "disrupt": "생산 중단",
    "materials": "광물",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 07:32",
+   "title": "유니온머티리얼 영업이익 적자 전환과 주식병합 이후의 재무 건전성 진단 - 블로그차트",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTkhjQVI0MFVzZGlTZWxjTHNuc0R1a0JvRFd6ZW9XdGZSeEZBYTFzZ1lMMVFkTkgyLTNjQlpJMGVoOGFaaFB0M05zYmhqbUtjTUFLYVFHNHgtX2UwVXlsMnBDeENuLXN3bGY3VGNTM0xuZENoMGZYR1dRNzB2eEMwcWlBWEJna0dra3VMXzg0eEFKNVdrbW83QzZ6emxHYy1US0lnS3F4b3prQXBRM2JFNVJ0YkoxdUVaZi1fQmFVcDBPWllQemxtTFpmUE1Md3M?oc=5",
+   "disrupt": "수출통제",
+   "materials": "진단;희토;희토류",
    "status": "RELEVANT"
   },
   {
@@ -382,6 +985,15 @@
    "status": "RELEVANT"
   },
   {
+   "source": "GOOGLE",
+   "published": "2026-12-12 07:00",
+   "title": "전쟁 중인데 유가는 왜 잠잠? #김한진 #강관우 - KPI뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vQVpsQ1dvZ0VmQWtmUnNkclIwcmNwUnFCQkFPQzZ3WnVNcGxyTzN5Q2p2SXdjVUJQNHBJQzdNX1c5RFFCSzlzVUVhUmNlTDZWRW9XbTdpVjZnaG_SAVJBVV95cUxQcmpGWTZJeGN1eUZ5Z0pHZ0ppSWZjR1JXSENpMHpUVUY5YUhVbGE1SFAzeEVHc1NBU1BYRmJvQTBDQkJiZm5ybDVRcHk0dnFYZnBn?oc=5",
+   "disrupt": "",
+   "materials": "",
+   "status": "NONE"
+  },
+  {
    "source": "NAVER",
    "published": "2026-12-12 06:59",
    "title": "전국 주유소 기름값 30주 연속 하락…서울 휘발유 4주째 1800원대",
@@ -434,6 +1046,15 @@
    "disrupt": "화재",
    "materials": "금",
    "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 06:41",
+   "title": "이란, 호르무즈 해협 통행 제한 강화…걸프 해상 운송 위협 - Investing.com 한국어",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vYTZ6OVJmRzNQVGJOWFhKQ1NpTWZ6emxUV290OGI4Nk05TDZ5NGRrLV9scFcwdkRNZGVoc0RXNUVrcTEwbDVxaGxLNFljU3R6OUM0Nl9KRXpmeEVNYWozRDRRUFNTYWl0ZkE?oc=5",
+   "disrupt": "",
+   "materials": "",
+   "status": "NONE"
   },
   {
    "source": "NAVER",
@@ -553,6 +1174,24 @@
    "status": "RELEVANT"
   },
   {
+   "source": "GOOGLE",
+   "published": "2026-12-12 05:21",
+   "title": "2035년 실리콘 코팅 내열 직물 시장 전망: 반도체·전기차 수요가 성장 견인 - 뉴스 및 통계 - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMFp1a0xncVYyT1d6bzExQWVDX0k1bkI3RkljT3BzdDZIYmNIUEVnbURQNVMwRS0wSlBra2VySTJwaFpRaUtDTnZpU2g4TWFHdjdxZ0JqRUdiUGhjd3dFc2dDbzJCcjl4cElmb3o3Wkk5RlU4aUtQc1VLa3NKYm9YcFZhOTh2dTM3dVJWb2ZUOWV3M3dQbDVnX205X1dKZDZSVElUdFpNU2Z0TEpDa1c1T3ctVGpNZXhlZ0lTcmpPR1NTeWtZRnJMXzIxdDJIQS0tdUJETzYyZXNrMjc1QVJSY2xodUN5Nl9GZGFSdlNnckNidw?oc=5",
+   "disrupt": "공급망 안전",
+   "materials": "반도체;실리콘",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 04:44",
+   "title": "中연구진 中희토류 매장량 전 세계 90%…美추정치 상회 - SBS Biz",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pYVQwT2JPcmVlR3JqMGJnSk5aV3dObEcxaXNYU21UdFBoaklySEVFdHlzeFdMZVFFOEY1RFJzSW9pOGk0ZFFYdkxQbEtLdG80ZlZr0gFYQVVfeXFMTkNSZ1c1VmN1RENNRTBReXZ3TTBKVzc4QnB2b3VVODdBTjZ5dFpRV25aWENYeG5MekxRdF9rRUE5ZFdIMmU0MWdreUJPZ0R0cVRfMk52ZTlfWg?oc=5",
+   "disrupt": "공급 차질",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
    "source": "NAVER",
    "published": "2026-12-12 04:22",
    "title": "중국, 희토류 앞세워 경제 보복 확대…미국식 제재 수단도 도입",
@@ -580,6 +1219,42 @@
    "status": "RELEVANT"
   },
   {
+   "source": "GOOGLE",
+   "published": "2026-12-12 03:59",
+   "title": "풍향계｜마이애미 미중 담판…휴전인가 전면전인가 - OBC 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GbzJCYW9rY2lEMThwdlB1M2tjRkRTaHo4dXQ4UWZBdlFTaGtRRTVWVEZaUmZ4Zk1mcUVmbVVqd1dYVnEwcVpIM1Z6VklpYkNpMVlOUUREUkRtbUJfU2ZsNmVJUUIzUzFKR2c?oc=5",
+   "disrupt": "수출통제",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 03:25",
+   "title": "中연구진 \"中희토류 매장량 전 세계 90%\"…美추정치 웃돌아 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wVmdzTWh0TVJlWkRwQUpEeFZocTlicy1UWlBzWDFsMWFfTkthOW0xNWNVV3gyamgzWkg4OXlMd2s0dkdFb1pPQjhOSmZ6Y1dlQUpGTVlBQXlvX3fSAWBBVV95cUxNMXhubUZLb0o1d3FnSFhDdzROV0FEdWtsOWp0Zm5YbkF5eHRfaUc3VFBnNUQwZWhzajZxUW50ak1JSnEzZVdoSXo1WGgtZnhSUmFsZjJWVjZvcDk1dFFSZnI?oc=5",
+   "disrupt": "생산 중단",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 03:22",
+   "title": "\"中 철강 감산에 철광석價 약세\" - 철강금속신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfLXZKTEtTa1V1eWZiVjFLYjkzZlJhRFB3RkdHdjJHV3R3dWYyb2lHZUEzZ0hzbHFZWG52cDBBV0UwcnNMRWgtclUwLVBZSkJWemhvZDBlYXFPMTVibGd3OWxzMWxFSWxPZUE?oc=5",
+   "disrupt": "생산 중단;약세",
+   "materials": "강판;금;철강;철광;철광석",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 03:11",
+   "title": "더불어민주당 \"청해부대 파견 목적·원칙 철저히 준수되도록 국회 차원 점검\" - 한국사회복지저널",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnYS1qM1h0VVlpaXdVTWdXU3hiMl9tQmFURVVCc0cxSU1sbF95NXJpaFdjVzFlTWtXV3RoYkdrQjVMTE9xbHMtenlFX0N5VnpRNWpzSEROeGNnLTZpUU1hcy01bUJFblJZbmE1bQ?oc=5",
+   "disrupt": "",
+   "materials": "목적",
+   "status": "NONE"
+  },
+  {
    "source": "NAVER",
    "published": "2026-12-12 02:48",
    "title": "프랑스 유엔대사 \"이란, 호르무즈 통제 권리 없어\"",
@@ -587,6 +1262,24 @@
    "disrupt": "",
    "materials": "지지",
    "status": "NONE"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 02:32",
+   "title": "중동 확전 우려 완화…국제유가 4개월 만에 최저치 - 스페셜경제",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JTmNPaUVrVWFPQ1RxVlhMNmtvTjUycEdhQ3RlZUVlYS0xbkNmVnJFZG5lWDNMMnY4ZlllQ292X0JiMlJJdE5Gd0VLQ1RQTjVFbE5Wd2hZT0IzMjJFUXhaSGNTRU96bmVxbndHeQ?oc=5",
+   "disrupt": "",
+   "materials": "",
+   "status": "NONE"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 02:31",
+   "title": "[동북아 정세 브리핑] 시진핑 13~16일 방미·日 홋카이도 장거리 미사일 배치·中 자동차 수출 1천만대 돌파·대만 라이칭더 “국방력·국민 단결로 평화 지켜야” - kor.theasian.asia",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PSGdZQ3FmZWVBVmtRRlBpOEhRNVpfWkhSZ3hHaWI2dzNBZ19HczFGdlAtUlFkLV9GWW93dU5iSHduLVBJWEdITkhyRHRqZDVGQ3ZN?oc=5",
+   "disrupt": "수출 제한",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
   },
   {
    "source": "NAVER",
@@ -598,12 +1291,39 @@
    "status": "CANDIDATE"
   },
   {
+   "source": "GOOGLE",
+   "published": "2026-12-12 02:14",
+   "title": "[차이나 위클리(CHINA WEEKLY)] 무역흑자 1조 1,600억 달러…중국의 수출 제국과 시진핑의 딜레마 - https://www.climatepol.com/",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlY092R2NqZ25mREVGWW5JWmlsNk1TUHpxeGp3VDBXb0RBVG1sLS1IbF9SeVZrbzVoLVZnaWFnRkRIXzdKbTRYdlltY0hJU3ktLUJjM29sOFBIaTFqM1dzck1XNExBV0VZTC00Xw?oc=5",
+   "disrupt": "수출 금지",
+   "materials": "금;반도체",
+   "status": "RELEVANT"
+  },
+  {
    "source": "NAVER",
    "published": "2026-12-12 01:43",
    "title": "李 “청해부대 우회 파병 주장 매우 부적절”… 정청래 최근 “재검토 ...",
    "url": "https://www.donga.com/news/Politics/article/all/20261211/135187590/2",
    "disrupt": "",
    "materials": "용해",
+   "status": "NONE"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 01:19",
+   "title": "세계 석유 공급 하루 230만 배럴 급감…유가 100달러 육박 - 에너지안전신문",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtVXdCWlU2eDZwN2ZYenl5ZlFaNHlHU1N4dE9XOTJSZHgwQXhYZVp6UW1XYU93eUxjN1plOVd0UzBEc1J2WnpHWWJuMWFQYWRMRDVfeXctbHpLV3E3V2dHMkdHeEs?oc=5",
+   "disrupt": "",
+   "materials": "석유",
+   "status": "NONE"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 01:10",
+   "title": "동남아 원유 60% 호르무즈 의존…하루 300만 배럴 부족 - 에너지안전신문",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZ2lPbFVOUG9mYXV4R1FNV3NLT0V5a2tmV1dvZXEwZ3plSWFrQUpJc1Y5MVF3cS1fNmFVcmx1MnlIQi0td04wc180NVE0OUd6WnBzUVBlTmpJcURMdkZ6bWVDZUc?oc=5",
+   "disrupt": "",
+   "materials": "",
    "status": "NONE"
   },
   {
@@ -623,6 +1343,15 @@
    "disrupt": "공급 차질",
    "materials": "광물;아연",
    "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-12 00:48",
+   "title": "호르무즈 봉쇄가 바꾼 원유 공급망…한국, 대체선 확보 넘어 비용 관리 과제 - 뉴스N연합",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE02RGVPV1NvWktMRGlCU25SVXR5M29uLVhtU0lBejZWUm9sVXlYNlR0ejBUYlZobmVhZE1NeTZHTHNkMW5JRVR2OGhR?oc=5",
+   "disrupt": "봉쇄",
+   "materials": "",
+   "status": "CANDIDATE"
   },
   {
    "source": "NAVER",
