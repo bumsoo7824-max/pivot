@@ -1,0 +1,1148 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>포트폴리오 · 현대오토에버 인턴십 지원</title>
+<meta name="viewport" content="width=1920">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+@font-face{font-family:'Pretendard';font-weight:400;src:url(fonts/Pretendard-Regular.woff2) format('woff2')}
+@font-face{font-family:'Pretendard';font-weight:500;src:url(fonts/Pretendard-Medium.woff2) format('woff2')}
+@font-face{font-family:'Pretendard';font-weight:600;src:url(fonts/Pretendard-SemiBold.woff2) format('woff2')}
+@font-face{font-family:'Pretendard';font-weight:700;src:url(fonts/Pretendard-Bold.woff2) format('woff2')}
+@font-face{font-family:'Pretendard';font-weight:800;src:url(fonts/Pretendard-ExtraBold.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:800;src:url(fonts/inter-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-weight:400;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-weight:500;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}
+@page{size:1920px 1080px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#2a2540}
+body{font-family:'Pretendard',sans-serif;color:#16131F;letter-spacing:-0.02em;line-height:1.55;-webkit-font-smoothing:antialiased}
+.page{width:1920px;height:1080px;position:relative;overflow:hidden;background:#F6F6F6;margin:0 auto 24px;break-after:page}
+@media print{.page{margin:0}html,body{background:none}}
+.en,.pg,.num,.eyebrow{font-family:'Inter','Pretendard',sans-serif}
+.purple{background:#5F3BD1;color:#fff}.green{background:#79FF33;color:#1B1340}
+.hdr{position:absolute;top:36px;left:96px;right:96px;display:flex;justify-content:space-between;font-size:14px;font-weight:600;color:#5F3BD1}
+.hdr .pg{color:#6B6880;font-weight:500}.hdr.dark,.hdr.dark .pg{color:rgba(255,255,255,.85)}
+.ftr{position:absolute;bottom:26px;left:96px;right:96px;display:flex;justify-content:space-between;font-size:12px;line-height:1.45;color:#8C89A0}
+.ftr span{text-decoration:underline;text-underline-offset:3px}.ftr span:last-child{text-align:right}
+.ftr.dark{color:rgba(255,255,255,.75)}
+.green .hdr,.green .hdr .pg,.green .ftr{color:#1B1340}
+.head{position:absolute;top:92px;left:96px;right:96px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:#5F3BD1}
+.eyebrow .pill{background:#5F3BD1;color:#fff;border-radius:999px;padding:4px 14px;font-size:14px}
+h1{font-size:42px;font-weight:700;letter-spacing:-0.03em;line-height:1.3;margin-top:12px}
+h1 em{font-style:normal;color:#5F3BD1}
+.sub{font-size:21px;font-weight:500;color:#6B6880;margin-top:6px}
+.body{position:absolute;left:96px;right:96px;top:272px;bottom:184px}
+.card{background:#fff;border:1.5px solid #E7E7E7;border-radius:10px;padding:24px 28px}
+.lbl{font-family:'Inter','Pretendard';font-size:13px;font-weight:700;letter-spacing:.04em;color:#5F3BD1;text-transform:uppercase}
+.h3{font-size:22px;font-weight:600;letter-spacing:-0.02em;margin-top:6px}
+.t{font-size:16px;color:#3B3850}
+.t.sm{font-size:15px}
+.muted{color:#6B6880}
+.num{font-weight:700;letter-spacing:-0.035em;line-height:1;color:#16131F}
+.num small{font-size:.42em;font-weight:600;margin-left:4px;letter-spacing:-0.02em}
+.kpi .num{font-size:64px}.kpi .k{font-size:15px;color:#6B6880;margin-top:10px;font-weight:500}
+.kpi.acc .num{color:#5F3BD1}
+.chk{color:#E5484D;font-weight:600;font-size:.92em;white-space:nowrap}
+.purple .chk{background:#fff;color:#D92D33;padding:1px 8px;border-radius:5px}
+.node.fixed{flex:none}
+.use{position:absolute;left:96px;right:96px;bottom:76px;height:84px;background:#5F3BD1;border-radius:999px;display:flex;align-items:center;padding:0 36px 0 14px;gap:24px;color:#fff}
+.use-badge{width:120px;height:58px;border-radius:999px;background:#fff;display:flex;align-items:center;justify-content:center;gap:8px;color:#5F3BD1;font-size:17px;flex:none}
+.use-tx{font-size:19px;font-weight:500;line-height:1.45}
+.use-k{display:block;font-size:13px;font-weight:700;color:#79FF33;letter-spacing:.02em}
+.ic{display:inline-block;vertical-align:middle;flex:none}
+.flow{display:flex;align-items:stretch;gap:0}
+.node{background:#fff;border:1.5px solid #E7E7E7;border-radius:10px;padding:16px 18px;flex:1}
+.node .lbl{font-size:12px}.node .nt{font-size:17px;font-weight:600;margin-top:4px;line-height:1.35}.node .nd{font-size:14px;color:#6B6880;margin-top:6px;line-height:1.45}
+.node.acc{border-color:#5F3BD1;background:#F3F0FD}
+.arrow{width:36px;display:flex;align-items:center;justify-content:center;color:#5F3BD1;flex:none}
+.codecard{background:#17122B;border-radius:10px;overflow:hidden;color:#E9E6F5}
+.codecard .cbar{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid rgba(255,255,255,.08);font-family:'JetBrains Mono';font-size:13px;color:#A9A4C2}
+.codecard .cbar b{color:#79FF33;font-weight:500}
+.codecard pre{font-family:'JetBrains Mono',monospace;font-size:14px;line-height:1.62;padding:12px 0 14px;letter-spacing:0}
+.ln{display:flex;white-space:pre}.ln .no{width:52px;text-align:right;padding-right:16px;color:#5D5878;flex:none;user-select:none}
+.shot{border-radius:10px;overflow:hidden;border:1.5px solid #E7E7E7;background:#fff;box-shadow:0 18px 40px -24px rgba(40,20,110,.35)}
+.shot .bar{height:30px;background:#EEECF4;display:flex;align-items:center;gap:7px;padding:0 12px}
+.shot .bar i{width:10px;height:10px;border-radius:50%;background:#CFCBDD;display:block}
+.shot .bar span{margin-left:12px;font-family:'Inter';font-size:12px;color:#8C89A0}
+.shot img{display:block;width:100%}
+.cap{font-size:13px;color:#8C89A0;margin-top:8px}
+svg text{font-family:'Pretendard','Inter',sans-serif}
+svg .ax{font-size:14px;fill:#6B6880}svg .ax.strong{fill:#16131F;font-weight:700}
+svg .val{font-size:15px;fill:#3B3850;font-weight:600}svg .val.strong{fill:#16131F;font-weight:700}
+svg .note{font-size:13px;fill:#8C89A0}
+svg .grid{stroke:#E7E7E7;stroke-width:1}
+svg .barlbl{font-size:16px;fill:#fff;font-weight:700}
+svg .mapnm{font-size:7.2px;font-weight:700;letter-spacing:-0.02em}
+svg .mapv{font-size:7.6px;font-weight:600;font-family:'Inter'}
+.tag{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #D9D4F2;border-radius:999px;padding:5px 14px;font-size:14px;font-weight:500;color:#3B3850;background:#fff}
+.split{position:relative;border:1.5px solid currentColor;padding:26px 56px}
+.split:before,.split:after{content:'';position:absolute;left:50%;width:120px;transform:translateX(-50%);height:4px;background:var(--bg)}
+.split:before{top:-2.5px}.split:after{bottom:-2.5px}
+.vtext{position:absolute;left:52px;bottom:120px;writing-mode:vertical-rl;transform:rotate(180deg);font-family:'Inter';font-size:13px;letter-spacing:.2em;opacity:.8}
+table.sc{width:100%;border-collapse:collapse;font-size:15px}
+table.sc th{font-size:13px;font-weight:600;color:#6B6880;text-align:right;padding:10px 12px;border-bottom:1.5px solid #E7E7E7}
+table.sc th:first-child,table.sc td:first-child{text-align:left}
+table.sc td{padding:9px 12px;text-align:right;border-bottom:1px solid #EFEDF5;font-family:'Inter','Pretendard';font-variant-numeric:tabular-nums}
+table.sc tr.hl td{background:#F3F0FD;font-weight:700;color:#5F3BD1}
+.mtx{width:100%;border-collapse:separate;border-spacing:0}
+.mtx th{font-size:17px;font-weight:600;color:#3B3850;padding:12px 10px;text-align:center;border-bottom:1.5px solid #E7E7E7}
+.mtx th:first-child{text-align:left}
+.mtx td{padding:24px 10px;text-align:center;border-bottom:1px solid #EAE8F1;font-size:18px}
+.mtx td:first-child{text-align:left;font-weight:600}
+.dot{display:inline-block;width:22px;height:22px;border-radius:50%;vertical-align:middle}
+.dot.f{background:#5F3BD1}.dot.h{border:2.5px solid #5F3BD1;background:#fff}.dot.n{width:8px;height:8px;background:#DAD7E5}
+</style></head><body>
+<section class="page purple" style="--bg:#5F3BD1">
+<div class="hdr dark"><span class="lab" style="text-decoration:underline;text-underline-offset:4px">현대오토에버 인턴십 지원<br>직무 <span class="chk">[확인 필요]</span></span><span class="pg">Portfolio 2026</span></div>
+<div style="position:absolute;left:0;right:0;top:150px;display:flex;flex-direction:column;align-items:center;gap:0">
+  <div class="split" style="--bg:#5F3BD1;color:#fff;padding:14px 44px;font-size:22px;font-weight:600">데이터 수집부터 현업 의사결정까지</div>
+  <div style="height:56px;color:#fff;display:flex;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="28"
+  height="28"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#fff"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v14" />
+  <path d="m19 12-7 7-7-7" />
+</svg></div>
+  <div class="split" style="--bg:#5F3BD1;color:#79FF33;padding:40px 90px;text-align:center">
+    <div style="font-size:84px;font-weight:800;letter-spacing:-0.04em;line-height:1.15;color:#79FF33">현장의 문제를<br>데이터와 IT로 풉니다</div>
+  </div>
+  <div style="height:56px;color:#fff;display:flex;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="28"
+  height="28"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#fff"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v14" />
+  <path d="m19 12-7 7-7-7" />
+</svg></div>
+  <div style="border:1.5px solid #fff;border-radius:999px;padding:16px 56px;font-size:26px;font-weight:600;color:#fff">비즈니스 문제를 IT로 번역하는 사람</div>
+  <div style="display:flex;gap:14px;margin-top:56px">
+   <span style="background:rgba(255,255,255,.12);border-radius:999px;padding:10px 24px;font-size:19px;color:#fff"><b style="color:#79FF33">4개</b> 데이터 · IT 프로젝트</span>
+   <span style="background:rgba(255,255,255,.12);border-radius:999px;padding:10px 24px;font-size:19px;color:#fff"><b style="color:#79FF33">35,191건</b> 자동 수집 운영</span>
+   <span style="background:rgba(255,255,255,.12);border-radius:999px;padding:10px 24px;font-size:19px;color:#fff"><b style="color:#79FF33">38건</b> 공모전 수상</span></div>
+</div>
+<div class="vtext" style="color:#fff">PORTFOLIO · DATA × IT</div>
+<div style="position:absolute;right:96px;bottom:84px;text-align:right;color:#fff">
+  <div style="font-size:15px;opacity:.8">지원자</div>
+  <div style="font-size:30px;font-weight:700"><span class="chk">[이름 확인 필요]</span></div>
+  <div style="font-size:16px;margin-top:6px;text-decoration:underline;text-underline-offset:4px" class="en">2026.12</div>
+</div>
+</section><section class="page green"><div class="hdr"><span class="lab">Contents</span><span class="pg">Page 02</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div style="position:absolute;right:96px;top:84px;text-align:right"><div style="font-size:48px;font-weight:800;letter-spacing:-0.04em">목차</div><div class="en" style="font-size:22px;font-weight:700">Contents</div></div>
+<div style="position:absolute;left:96px;top:104px;max-width:900px"><div style="font-size:30px;font-weight:700;line-height:1.35">수집 → 분석 → 현업 의사결정,<br>네 개의 프로젝트가 하나의 흐름입니다</div></div>
+<div style="position:absolute;left:96px;top:300px;width:400px">
+<div style="display:inline-block;border:1.5px solid #1B1340;border-radius:50%;padding:4px 18px;font-family:Inter;font-weight:700;font-size:16px">01</div>
+<div style="margin-top:14px;border:1.5px solid #1B1340;padding:18px 22px;background:rgba(255,255,255,.35)"><div style="font-size:24px;font-weight:700">Supply-Pivot</div><div style="font-size:16px;font-weight:500;margin-top:2px">공급망 사각지대 진단 플랫폼</div></div>
+<div style="margin-top:12px;border:1.5px solid #1B1340;padding:14px 22px;font-size:15px;line-height:1.75"><div>· 공공 API 4계층 통합</div><div>· HHI · 1위국 비중</div><div>· 정적 대시보드</div></div></div><div style="position:absolute;left:536px;top:370px;width:400px">
+<div style="display:inline-block;border:1.5px solid #1B1340;border-radius:50%;padding:4px 18px;font-family:Inter;font-weight:700;font-size:16px">02</div>
+<div style="margin-top:14px;border:1.5px solid #1B1340;padding:18px 22px;background:rgba(255,255,255,.35)"><div style="font-size:24px;font-weight:700">공급망 이슈 자동 수집</div><div style="font-size:16px;font-weight:500;margin-top:2px">하루 2회 무인 수집 시스템</div></div>
+<div style="margin-top:12px;border:1.5px solid #1B1340;padding:14px 22px;font-size:15px;line-height:1.75"><div>· 네이버 API · 구글 RSS</div><div>· 3단계 자동 분류</div><div>· 재현율 검증</div></div></div><div style="position:absolute;left:976px;top:440px;width:400px">
+<div style="display:inline-block;border:1.5px solid #1B1340;border-radius:50%;padding:4px 18px;font-family:Inter;font-weight:700;font-size:16px">03</div>
+<div style="margin-top:14px;border:1.5px solid #1B1340;padding:18px 22px;background:rgba(255,255,255,.35)"><div style="font-size:24px;font-weight:700">전북 금융사막 대응</div><div style="font-size:16px;font-weight:500;margin-top:2px">우리은행 채널 최적화</div></div>
+<div style="margin-top:12px;border:1.5px solid #1B1340;padding:14px 22px;font-size:15px;line-height:1.75"><div>· 실도로 이동시간</div><div>· MCLP 입지 최적화</div><div>· 36개 시나리오</div></div></div><div style="position:absolute;left:1416px;top:510px;width:400px">
+<div style="display:inline-block;border:1.5px solid #1B1340;border-radius:50%;padding:4px 18px;font-family:Inter;font-weight:700;font-size:16px">04</div>
+<div style="margin-top:14px;border:1.5px solid #1B1340;padding:18px 22px;background:rgba(255,255,255,.35)"><div style="font-size:24px;font-weight:700">카본팜</div><div style="font-size:16px;font-weight:500;margin-top:2px">탄소흡수량 산정 플랫폼</div></div>
+<div style="margin-top:12px;border:1.5px solid #1B1340;padding:14px 22px;font-size:15px;line-height:1.75"><div>· 공공데이터 6종</div><div>· PINN · 위성영상</div><div>· 자동 인증 흐름</div></div></div>
+<div style="position:absolute;left:96px;right:96px;bottom:96px;display:flex;gap:16px;font-size:17px;font-weight:600">
+<div style="border:1.5px solid #1B1340;border-radius:999px;padding:10px 26px">05 · 현장 경험: 카페 매니저</div>
+<div style="border:1.5px solid #1B1340;border-radius:999px;padding:10px 26px">06 · 수상 · 활동 타임라인</div>
+<div style="border:1.5px solid #1B1340;border-radius:999px;padding:10px 26px">07 · 마무리</div></div>
+</section><section class="page"><div class="hdr"><span class="lab">About Me</span><span class="pg">Page 03</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">About Me</span></span>
+<h1>경영학으로 문제를 읽고,<br><em>파이프라인으로 답을 만듭니다</em></h1></div>
+<div class="body" style="top:290px;bottom:96px;display:grid;grid-template-columns:600px 1fr;gap:56px">
+ <div style="display:flex;flex-direction:column;gap:16px">
+  <div class="card"><div class="lbl">Education</div><div style="font-size:24px;font-weight:700;margin-top:8px">전북대학교 경영학과</div><div class="t muted">학년 · 졸업 예정 시기 <span class="chk">[확인 필요]</span></div></div>
+  <div class="card"><div class="lbl">One line</div><div style="font-size:20px;font-weight:600;margin-top:8px;line-height:1.5">현장에서 들은 문제를 데이터 구조로 바꾸고, 매일 돌아가는 시스템으로 만듭니다.</div></div>
+  <div class="card"><div class="lbl">Tools used in projects</div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">SQLite</span><span class="tag">REST API</span><span class="tag">RSS 크롤링</span><span class="tag">GitHub Actions</span><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span><span class="tag">recharts</span><span class="tag">OSRM</span><span class="tag">MCLP</span><span class="tag">LLM API</span></div>
+  <div style="font-size:13px;color:#8C89A0;margin-top:14px">프로젝트 코드와 산출물에 실제로 쓰인 기술 기준</div></div>
+  <div class="card" style="display:flex;gap:40px;align-items:center;flex:1;background:#F3F0FD;border-color:#D9D4F2">
+   <div class="kpi acc"><div class="num" style="font-size:48px">38<small>건</small></div><div class="k">공모전 수상 (활동 기록 기준)</div></div>
+   <div class="kpi"><div class="num" style="font-size:48px">3<small>건</small></div><div class="k">2026 AI · 공공데이터 · 빅데이터 대회 수상</div></div>
+  </div>
+ </div>
+ <div style="display:flex;flex-direction:column;gap:20px"><div class="lbl" style="margin-bottom:-6px">Core Competencies</div><div class="card" style="display:flex;gap:22px;align-items:center;padding:26px 30px;flex:1">
+<div style="width:64px;height:64px;border-radius:50%;background:#F0EDFC;display:flex;align-items:center;justify-content:center;flex:none"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="32"
+  height="32"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5v14a9 3 0 0 0 12 2.84" />
+  <path d="M21 5v3" />
+  <path d="m21 12-3 5h4l-3 5" />
+  <path d="M3 12a9 3 0 0 0 11.59 2.87" />
+</svg></div>
+<div><div style="font-size:22px;font-weight:700">데이터 수집 자동화</div><div class="t" style="margin-top:4px">API, RSS를 묶어 사람 없이 매일 도는 수집기를 만듭니다.</div><div style="font-size:14px;color:#5F3BD1;font-weight:600;margin-top:8px">근거 · 02 하루 2회 자동 수집, 누적 35,191건</div></div></div><div class="card" style="display:flex;gap:22px;align-items:center;padding:26px 30px;flex:1">
+<div style="width:64px;height:64px;border-radius:50%;background:#F0EDFC;display:flex;align-items:center;justify-content:center;flex:none"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="32"
+  height="32"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
+  <circle cx="18" cy="19" r="3" />
+  <circle cx="6" cy="5" r="3" />
+</svg></div>
+<div><div style="font-size:22px;font-weight:700">분석 · 최적화 모델링</div><div class="t" style="margin-top:4px">지표와 최적화 모델로 '어디에 무엇을'을 숫자로 답합니다.</div><div style="font-size:14px;color:#5F3BD1;font-weight:600;margin-top:8px">근거 · 03 MCLP, 실도로 이동시간, 36개 시나리오</div></div></div><div class="card" style="display:flex;gap:22px;align-items:center;padding:26px 30px;flex:1">
+<div style="width:64px;height:64px;border-radius:50%;background:#F0EDFC;display:flex;align-items:center;justify-content:center;flex:none"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="32"
+  height="32"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="7" height="9" x="3" y="3" rx="1" />
+  <rect width="7" height="5" x="14" y="3" rx="1" />
+  <rect width="7" height="9" x="14" y="12" rx="1" />
+  <rect width="7" height="5" x="3" y="16" rx="1" />
+</svg></div>
+<div><div style="font-size:22px;font-weight:700">현업용 대시보드</div><div class="t" style="margin-top:4px">결론이 한 화면에 보이도록 만들고, 한계도 같이 적습니다.</div><div style="font-size:14px;color:#5F3BD1;font-weight:600;margin-top:8px">근거 · 01 사각지대 272건 진단 대시보드</div></div></div>
+</div>
+</div></section><section class="page"><div class="hdr"><span class="lab">Competency Map</span><span class="pg">Page 04</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">역량 맵</span></span>
+<h1>여섯 가지 역량이 <em>네 개 프로젝트와 현장 경험</em>에서 나왔습니다</h1></div>
+<div class="body" style="top:250px;bottom:110px"><div class="card" style="padding:18px 34px 12px">
+<table class="mtx"><thead><tr><th style="width:360px">역량 \ 근거</th><th>01 Supply-Pivot</th><th>02 자동 수집</th><th>03 금융사막</th><th>04 카본팜</th><th>카페 매니저</th></tr></thead><tbody><tr><td>데이터 수집 자동화 (API · 크롤링)</td><td><span class="dot f"></span></td><td><span class="dot f"></span></td><td><span class="dot n"></span></td><td><span class="dot h"></span></td><td><span class="dot n"></span></td></tr><tr><td>데이터 정제 · 통합</td><td><span class="dot f"></span></td><td><span class="dot f"></span></td><td><span class="dot h"></span></td><td><span class="dot h"></span></td><td><span class="dot h"></span></td></tr><tr><td>분석 · 최적화 모델링</td><td><span class="dot f"></span></td><td><span class="dot h"></span></td><td><span class="dot f"></span></td><td><span class="dot f"></span></td><td><span class="dot n"></span></td></tr><tr><td>시각화 · 대시보드</td><td><span class="dot f"></span></td><td><span class="dot h"></span></td><td><span class="dot f"></span></td><td><span class="dot f"></span></td><td><span class="dot n"></span></td></tr><tr><td>검증 · 한계 기록</td><td><span class="dot f"></span></td><td><span class="dot f"></span></td><td><span class="dot f"></span></td><td><span class="dot h"></span></td><td><span class="dot n"></span></td></tr><tr><td>현장 운영 이해</td><td><span class="dot h"></span></td><td><span class="dot n"></span></td><td><span class="dot h"></span></td><td><span class="dot h"></span></td><td><span class="dot f"></span></td></tr>
+<tr><td style="color:#5F3BD1;border-bottom:none;padding-top:16px">현대오토에버 사업 연결</td><td style="font-size:14px;font-weight:600;color:#5F3BD1;line-height:1.4;padding-top:16px;border-bottom:none">그룹 제조 · 물류 IT<br>(부품 공급망)</td><td style="font-size:14px;font-weight:600;color:#5F3BD1;line-height:1.4;padding-top:16px;border-bottom:none">시스템 구축 · 운영<br>(배치 자동화)</td><td style="font-size:14px;font-weight:600;color:#5F3BD1;line-height:1.4;padding-top:16px;border-bottom:none">내비게이션 · 지도<br>(위치 기반)</td><td style="font-size:14px;font-weight:600;color:#5F3BD1;line-height:1.4;padding-top:16px;border-bottom:none">그룹 DX · ESG<br>(공공데이터 연계)</td><td style="font-size:14px;font-weight:600;color:#5F3BD1;line-height:1.4;padding-top:16px;border-bottom:none">현업 사용자<br>이해</td></tr></tbody></table></div>
+<div style="display:flex;gap:28px;margin-top:16px;font-size:14px;color:#6B6880;align-items:center">
+<span><span class="dot f"></span> 핵심으로 수행</span><span><span class="dot h"></span> 부분 활용</span><span><span class="dot n"></span> 해당 없음</span>
+<span style="margin-left:auto">판정 근거: projects.md의 프로젝트별 원본 파일. 프로젝트 내 개인 역할 범위는 <span class="chk">[확인 필요]</span></span></div></div>
+</section><section class="page"><div class="hdr"><span class="lab">Project 01 · Supply-Pivot</span><span class="pg">Page 05</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">Project 01</span>Supply-Pivot · AI 기반 공급망 전환 설계 플랫폼 · 1/2</span>
+<h1>흩어진 공공데이터 4계층을 묶어, <em>공급망 위기를 통계보다 먼저</em> 봅니다</h1></div>
+<div class="body" style="display:grid;grid-template-columns:1fr 860px;gap:40px">
+ <div style="display:flex;flex-direction:column;gap:18px">
+  <div class="card" style="padding:20px 26px"><div class="lbl">Question</div><div style="font-size:20px;font-weight:600;margin-top:6px;line-height:1.45">중소기업은 특정국에 쏠린 원자재의 위기를 확정 통계가 나온 뒤에야 압니다. 데이터는 기관마다 흩어져 있고, 대체 공급선 연결도 없습니다.</div></div>
+  <div class="lbl" style="margin-top:4px">Data Pipeline</div>
+  <div class="flow" style="gap:0">
+   <div style="display:flex;flex-direction:column;gap:8px;width:250px"><div class="node" style="padding:12px 16px"><div class="nt" style="font-size:16px">관세청 수출입통계</div><div class="nd" style="margin-top:2px">HS6 × 국가 · 42개월</div></div><div class="node" style="padding:12px 16px"><div class="nt" style="font-size:16px">한국은행 ECOS</div><div class="nd" style="margin-top:2px">수입물가지수 · 18개월</div></div><div class="node" style="padding:12px 16px"><div class="nt" style="font-size:16px">KOTRA 해외시장뉴스</div><div class="nd" style="margin-top:2px">884건 중 공급망 60건</div></div><div class="node" style="padding:12px 16px"><div class="nt" style="font-size:16px">KOTRA 해외법인</div><div class="nd" style="margin-top:2px">9,927사 · 84개국</div></div></div>
+   <div class="arrow"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div>
+   <div style="display:flex;flex-direction:column;gap:10px;flex:1">
+    <div class="node"><div class="lbl">정제 · 통합</div><div class="nt">HS ↔ 산업분류 브리지, 국가명 매핑</div><div class="nd">값이 없으면 0을 넣지 않고 "산출 불가"로 표기</div></div>
+    <div class="node acc"><div class="lbl">지표</div><div class="nt">HHI · 1위국 비중 · 단가 변동 · 뉴스 신호</div></div>
+    <div class="node"><div class="lbl">3단 경보</div><div class="nt">세 계층 임계값을 모두 넘을 때만 경보</div><div class="nd">예측하지 않고 확정 통계를 진단</div></div>
+   </div>
+  </div>
+ </div>
+ <div class="codecard" style="align-self:start"><div class="cbar"><span>scripts/<b>build_static_data.py</b> · HHI와 대체 공급국 산출</span><span>Python · pandas</span></div>
+ <pre><div class="ln"><span class="no">647</span><span class="tx"><span style="color: #B9A6FF">for</span> <span style="color: #E9E6F5">hs4</span><span style="color: #B7B3C9">,</span> <span style="color: #E9E6F5">d</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">c</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">groupby</span><span style="color: #B7B3C9">(</span><span style="color: #79FF33">"hs4"</span><span style="color: #B7B3C9">):</span></span></div><div class="ln"><span class="no">648</span><span class="tx">    <span style="color: #E9E6F5">by_country</span> <span style="color: #B9A6FF">=</span> <span style="color: #E9E6F5">d</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">groupby</span><span style="color: #B7B3C9">(</span><span style="color: #79FF33">"statCdCntnKor1"</span><span style="color: #B7B3C9">)[</span><span style="color: #79FF33">"impDlr"</span><span style="color: #B7B3C9">]</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">sum</span><span style="color: #B7B3C9">()</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">sort_values</span><span style="color: #B7B3C9">(</span><span style="color: #E9E6F5">ascending</span><span style="color: #B9A6FF">=False</span><span style="color: #B7B3C9">)</span></span></div><div class="ln"><span class="no">649</span><span class="tx">    <span style="color: #E9E6F5">total</span> <span style="color: #B9A6FF">=</span> <span style="color: #E9E6F5">by_country</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">sum</span><span style="color: #B7B3C9">()</span></span></div><div class="ln"><span class="no">650</span><span class="tx">    <span style="color: #E9E6F5">shares</span> <span style="color: #B9A6FF">=</span> <span style="color: #B7B3C9">(</span><span style="color: #E9E6F5">by_country</span> <span style="color: #B9A6FF">/</span> <span style="color: #E9E6F5">total</span><span style="color: #B7B3C9">)</span></span></div><div class="ln"><span class="no">651</span><span class="tx">    <span style="color: #E9E6F5">hhi</span> <span style="color: #B9A6FF">=</span> <span style="color: #8FD3FF">float</span><span style="color: #B7B3C9">((</span><span style="color: #E9E6F5">shares</span> <span style="color: #B9A6FF">**</span> <span style="color: #FFC46B">2</span><span style="color: #B7B3C9">)</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">sum</span><span style="color: #B7B3C9">())</span></span></div><div class="ln"><span class="no">652</span><span class="tx">    <span style="color: #E9E6F5">top</span> <span style="color: #B9A6FF">=</span> <span style="color: #E9E6F5">by_country</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">index</span><span style="color: #B7B3C9">[</span><span style="color: #FFC46B">0</span><span style="color: #B7B3C9">]</span></span></div><div class="ln"><span class="no">653</span><span class="tx"> </span></div><div class="ln"><span class="no">654</span><span class="tx">    <span style="color: #E9E6F5">alts</span> <span style="color: #B9A6FF">=</span> <span style="color: #B7B3C9">[]</span></span></div><div class="ln"><span class="no">655</span><span class="tx">    <span style="color: #B9A6FF">for</span> <span style="color: #E9E6F5">name</span><span style="color: #B7B3C9">,</span> <span style="color: #E9E6F5">amt</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">by_country</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">iloc</span><span style="color: #B7B3C9">[</span><span style="color: #FFC46B">1</span><span style="color: #B7B3C9">:</span><span style="color: #FFC46B">6</span><span style="color: #B7B3C9">]</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">items</span><span style="color: #B7B3C9">():</span></span></div><div class="ln"><span class="no">656</span><span class="tx">        <span style="color: #E9E6F5">alts</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">append</span><span style="color: #B7B3C9">({</span></span></div><div class="ln"><span class="no">657</span><span class="tx">            <span style="color: #79FF33">"country"</span><span style="color: #B7B3C9">:</span> <span style="color: #E9E6F5">name</span><span style="color: #B7B3C9">,</span></span></div><div class="ln"><span class="no">658</span><span class="tx">            <span style="color: #79FF33">"import_usd"</span><span style="color: #B7B3C9">:</span> <span style="color: #8FD3FF">int</span><span style="color: #B7B3C9">(</span><span style="color: #E9E6F5">amt</span><span style="color: #B7B3C9">),</span></span></div><div class="ln"><span class="no">659</span><span class="tx">            <span style="color: #79FF33">"share"</span><span style="color: #B7B3C9">:</span> <span style="color: #E9E6F5">num</span><span style="color: #B7B3C9">(</span><span style="color: #E9E6F5">amt</span> <span style="color: #B9A6FF">/</span> <span style="color: #E9E6F5">total</span><span style="color: #B7B3C9">),</span></span></div><div class="ln"><span class="no">660</span><span class="tx">            <span style="color: #79FF33">"kotra_offices"</span><span style="color: #B7B3C9">:</span> <span style="color: #8FD3FF">int</span><span style="color: #B7B3C9">(</span><span style="color: #E9E6F5">kotra_counts</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">get</span><span style="color: #B7B3C9">(</span><span style="color: #E9E6F5">name</span><span style="color: #B7B3C9">,</span> <span style="color: #FFC46B">0</span><span style="color: #B7B3C9">))</span> <span style="color: #B9A6FF">if</span> <span style="color: #E9E6F5">name</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">kotra_counts</span> <span style="color: #B9A6FF">else</span> <span style="color: #B9A6FF">None</span><span style="color: #B7B3C9">,</span></span></div><div class="ln"><span class="no">661</span><span class="tx">        <span style="color: #B7B3C9">})</span></span></div></pre>
+ <div style="padding:0 18px 16px;font-size:14px;color:#B7B3C9;line-height:1.55;font-family:Pretendard">품목별 국가 수입액 비중의 제곱합이 HHI. 1위국을 뺀 상위 5개국을 대체 공급 후보로 묶고, KOTRA 해외법인 수를 붙여 실행 단계로 넘깁니다.</div></div>
+</div>
+<div class="use" style="background:#fff;border:1.5px solid #E7E7E7;color:#16131F"><div class="use-badge" style="background:#5F3BD1;color:#fff"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#fff"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+</svg><b>Stack</b></div>
+<div class="use-tx" style="font-size:17px">Python (pandas, pyarrow, requests) · ECOS · UN Comtrade · 공공데이터포털 API · SQLite · Next.js · Tailwind · recharts · GitHub Pages</div></div>
+</section><section class="page"><div class="hdr"><span class="lab">Project 01 · Supply-Pivot</span><span class="pg">Page 06</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">Project 01</span>Supply-Pivot · 결과와 성과 · 2/2</span>
+<h1>355개 품목 중 <em>272개 관리 사각지대</em>를 찾아냈습니다</h1></div>
+<div class="body" style="display:grid;grid-template-columns:700px 1fr;gap:44px">
+ <div style="display:flex;flex-direction:column;gap:18px">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+   <div class="card kpi acc" style="padding:20px 24px"><div class="num" style="font-size:56px">272<small>개</small></div><div class="k">수입 집중 사각지대 / 모집단 355개</div></div>
+   <div class="card kpi" style="padding:20px 24px"><div class="num" style="font-size:56px">10<small>일</small></div><div class="k">골든타임 · 수입물가지수가 관세청보다 먼저 공표</div></div>
+  </div>
+  <div class="card" style="padding:18px 24px"><div class="lbl">위험 등급 분포 · 272개</div><div style="margin-top:10px"><svg viewBox="0 0 640 40" width="640" height="40"><rect x="0" y="0" width="262.5" height="40" rx="4" fill="#E5484D"/><rect x="264.5" y="0" width="375.5" height="40" rx="4" fill="#D98A0B"/><text x="16" y="26" class="barlbl">RED 위험 112</text><text x="280.5" y="26" class="barlbl">YELLOW 주의 160</text></svg></div></div>
+  <div class="card" style="flex:1;padding:18px 24px"><div class="lbl">1위 수입국 분포</div><div class="h3" style="font-size:19px">사각지대 절반 이상이 한 나라에 쏠려 있습니다</div><div style="margin-top:6px"><svg viewBox="0 0 640 204" width="640" height="204"><text x="106" y="22" text-anchor="end" class="ax">중국</text><rect x="120" y="7" width="400.0" height="20" rx="4" fill="#5F3BD1"/><text x="530.0" y="23" class="val strong">150건 · 55.1%</text><text x="106" y="56" text-anchor="end" class="ax">일본</text><rect x="120" y="41" width="80.0" height="20" rx="4" fill="#C9C2EE"/><text x="210.0" y="57" class="val">30건</text><text x="106" y="90" text-anchor="end" class="ax">미국</text><rect x="120" y="75" width="61.3" height="20" rx="4" fill="#C9C2EE"/><text x="191.3" y="91" class="val">23건</text><text x="106" y="124" text-anchor="end" class="ax">인도네시아</text><rect x="120" y="109" width="18.7" height="20" rx="4" fill="#C9C2EE"/><text x="148.7" y="125" class="val">7건</text><text x="106" y="158" text-anchor="end" class="ax">베트남</text><rect x="120" y="143" width="18.7" height="20" rx="4" fill="#C9C2EE"/><text x="148.7" y="159" class="val">7건</text><text x="106" y="192" text-anchor="end" class="ax">기타 27개국</text><rect x="120" y="177" width="146.7" height="20" rx="4" fill="#C9C2EE"/><text x="276.7" y="193" class="val">55건</text></svg></div></div>
+ </div>
+ <div style="display:flex;flex-direction:column;gap:18px">
+  <div><div class="shot"><div class="bar"><i></i><i></i><i></i><span>supply-pivot / blindspots</span></div><img src="assets/sp_blindspots.jpg" style="height:430px;object-fit:cover;object-position:top"></div><div class="cap">실제 구현 화면 · HHI × 1위국 비중 산점도 (데모 사이트 빌드 후 캡처)</div></div>
+  <div class="card" style="padding:16px 24px;display:flex;gap:40px"><div><span class="lbl">내 역할</span> <span class="t" style="margin-left:8px"><span class="chk">[확인 필요]</span></span></div><div><span class="lbl">수상</span> <span class="t" style="margin-left:8px">연결된 대회명 <span class="chk">[확인 필요]</span></span></div></div>
+ </div>
+</div>
+<div class="use"><div class="use-badge"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
+  <path d="M7 14h.01" />
+  <path d="M17 14h.01" />
+  <rect width="18" height="8" x="3" y="10" rx="2" />
+  <path d="M5 18v2" />
+  <path d="M19 18v2" />
+</svg><b>활용</b></div><div class="use-tx"><span class="use-k">현대오토에버에서 이렇게 쓰겠습니다</span>발표 로드맵에서 다음 적용처로 꼽은 <b>자동차 부품</b>처럼, 그룹 협력사 부품의 국가 의존도를 공공데이터로 상시 진단하는 공급망 IT에 쓰겠습니다.</div></div>
+</section><section class="page"><div class="hdr"><span class="lab">Project 02 · 공급망 이슈 자동 수집</span><span class="pg">Page 07</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">Project 02</span>공급망 이슈 자동 수집 시스템 · Supply-Pivot 실시간 탐지 모듈 · 1/2</span>
+<h1>사람이 매일 검색하던 일을, <em>하루 두 번 스스로 도는 시스템</em>으로</h1></div>
+<div class="body">
+ <div class="flow"><div class="node" style="padding:18px 18px"><div style="color:#5F3BD1"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6l4 2" />
+</svg></div><div class="lbl" style="margin-top:10px">스케줄러</div><div class="nt">GitHub Actions</div><div class="nd">매일 09:00 · 17:00 KST</div></div><div class="arrow"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node" style="padding:18px 18px"><div style="color:#5F3BD1"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg></div><div class="lbl" style="margin-top:10px">수집</div><div class="nt">네이버 API · 구글뉴스 RSS</div><div class="nd">사건어 8 × 품목어 15 + 광역 4 = 124개 쿼리</div></div><div class="arrow"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node" style="padding:18px 18px"><div style="color:#5F3BD1"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z" />
+</svg></div><div class="lbl" style="margin-top:10px">정제</div><div class="nt">태그 제거 · 기간 필터</div><div class="nd">URL 기준 중복 제거, 429 재시도</div></div><div class="arrow"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node acc" style="padding:18px 18px"><div style="color:#5F3BD1"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 6a9 9 0 0 0-9 9V3" />
+  <circle cx="18" cy="6" r="3" />
+  <circle cx="6" cy="18" r="3" />
+</svg></div><div class="lbl" style="margin-top:10px">분류</div><div class="nt">RELEVANT · CANDIDATE · NONE</div><div class="nd">품목어 사전: 관세청 HS6 1,109개 품목명에서 추출</div></div><div class="arrow"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div><div class="node" style="padding:18px 18px"><div style="color:#5F3BD1"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+  <path d="M3 12a9 3 0 0 0 18 0" />
+</svg></div><div class="lbl" style="margin-top:10px">적재 · 배포</div><div class="nt">SQLite → JSON → 사이트</div><div class="nd">재빌드 후 gh-pages 자동 배포</div></div></div>
+ <div style="display:grid;grid-template-columns:900px 1fr;gap:36px;margin-top:24px">
+  <div class="codecard"><div class="cbar"><span>pipeline_v2/<b>discover_collect.py</b> · 3단계 분류 (docstring 생략)</span><span>Python 표준 라이브러리</span></div>
+  <pre><div class="ln"><span class="no">80</span><span class="tx"><span style="color: #B9A6FF">def</span><span style="color: #E9E6F5"> </span><span style="color: #FFF; font-weight: bold">classify</span><span style="color: #B7B3C9">(</span><span style="color: #E9E6F5">title</span><span style="color: #B7B3C9">,</span> <span style="color: #E9E6F5">text</span><span style="color: #B9A6FF">=</span><span style="color: #79FF33">""</span><span style="color: #B7B3C9">):</span></span></div><div class="ln"><span class="no">97</span><span class="tx">    <span style="color: #E9E6F5">t</span> <span style="color: #B9A6FF">=</span> <span style="color: #79FF33">f"{</span><span style="color: #E9E6F5">title</span><span style="color: #79FF33">} {</span><span style="color: #E9E6F5">text</span><span style="color: #79FF33">}"</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">lower</span><span style="color: #B7B3C9">()</span></span></div><div class="ln"><span class="no">98</span><span class="tx">    <span style="color: #E9E6F5">d</span> <span style="color: #B9A6FF">=</span> <span style="color: #8FD3FF">sorted</span><span style="color: #B7B3C9">({</span><span style="color: #E9E6F5">k</span> <span style="color: #B9A6FF">for</span> <span style="color: #E9E6F5">k</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">DISRUPT</span> <span style="color: #B9A6FF">if</span> <span style="color: #E9E6F5">k</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">t</span><span style="color: #B7B3C9">})</span></span></div><div class="ln"><span class="no">99</span><span class="tx">    <span style="color: #E9E6F5">co</span> <span style="color: #B9A6FF">=</span> <span style="color: #8FD3FF">any</span><span style="color: #B7B3C9">(</span><span style="color: #E9E6F5">a</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">t</span> <span style="color: #B9A6FF">for</span> <span style="color: #E9E6F5">a</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">ACTION_ROOT</span><span style="color: #B7B3C9">)</span> <span style="color: #B9A6FF">and</span> <span style="color: #8FD3FF">any</span><span style="color: #B7B3C9">(</span><span style="color: #E9E6F5">w</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">t</span> <span style="color: #B9A6FF">for</span> <span style="color: #E9E6F5">w</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">TRADE_WORD</span><span style="color: #B7B3C9">)</span></span></div><div class="ln"><span class="no">100</span><span class="tx">    <span style="color: #E9E6F5">m</span> <span style="color: #B9A6FF">=</span> <span style="color: #8FD3FF">sorted</span><span style="color: #B7B3C9">({</span><span style="color: #E9E6F5">k</span><span style="color: #B9A6FF">.</span><span style="color: #E9E6F5">strip</span><span style="color: #B7B3C9">()</span> <span style="color: #B9A6FF">for</span> <span style="color: #E9E6F5">k</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">MATERIALS</span> <span style="color: #B9A6FF">if</span> <span style="color: #E9E6F5">k</span> <span style="color: #B9A6FF">in</span> <span style="color: #E9E6F5">t</span><span style="color: #B7B3C9">})</span></span></div><div class="ln"><span class="no">101</span><span class="tx">    <span style="color: #B9A6FF">if</span> <span style="color: #B7B3C9">(</span><span style="color: #E9E6F5">d</span> <span style="color: #B9A6FF">or</span> <span style="color: #E9E6F5">co</span><span style="color: #B7B3C9">)</span> <span style="color: #B9A6FF">and</span> <span style="color: #E9E6F5">m</span><span style="color: #B7B3C9">:</span></span></div><div class="ln"><span class="no">102</span><span class="tx">        <span style="color: #E9E6F5">status</span> <span style="color: #B9A6FF">=</span> <span style="color: #79FF33">"RELEVANT"</span></span></div><div class="ln"><span class="no">103</span><span class="tx">    <span style="color: #B9A6FF">elif</span> <span style="color: #E9E6F5">d</span> <span style="color: #B9A6FF">or</span> <span style="color: #E9E6F5">co</span><span style="color: #B7B3C9">:</span></span></div><div class="ln"><span class="no">104</span><span class="tx">        <span style="color: #E9E6F5">status</span> <span style="color: #B9A6FF">=</span> <span style="color: #79FF33">"CANDIDATE"</span></span></div><div class="ln"><span class="no">105</span><span class="tx">    <span style="color: #B9A6FF">else</span><span style="color: #B7B3C9">:</span></span></div><div class="ln"><span class="no">106</span><span class="tx">        <span style="color: #E9E6F5">status</span> <span style="color: #B9A6FF">=</span> <span style="color: #79FF33">"NONE"</span></span></div><div class="ln"><span class="no">107</span><span class="tx">    <span style="color: #B9A6FF">return</span> <span style="color: #E9E6F5">d</span><span style="color: #B7B3C9">,</span> <span style="color: #E9E6F5">m</span><span style="color: #B7B3C9">,</span> <span style="color: #E9E6F5">status</span></span></div></pre></div>
+  <div style="display:flex;flex-direction:column;gap:14px">
+   <div class="card" style="padding:18px 24px"><div class="lbl">Why 3단계</div><div class="t" style="margin-top:6px">사건 신호는 있는데 품목어가 없는 기사를 버리지 않고 <b>CANDIDATE</b>로 남깁니다. 사람이 보고 새 품목어를 사전에 추가하는 발견 경로입니다.</div></div>
+   <div class="card" style="padding:18px 24px"><div class="lbl">무엇을 저장하나</div><div class="t" style="margin-top:6px">제목 · 링크 · 발행시각 · 발췌 200자만 저장합니다. 검색어별 전체 건수는 일자별로 따로 기록해 관심도 추이를 봅니다.</div></div>
+   <div class="card" style="padding:18px 24px"><div class="lbl">운영 안정성</div><div class="t" style="margin-top:6px">키가 없으면 그 소스만 건너뛰고, 연속 5회 실패하면 중단합니다. 실행마다 수집 · 신규 · 오류 건수를 runs 테이블에 기록합니다.</div></div>
+  </div>
+ </div>
+</div>
+<div class="use" style="background:#fff;border:1.5px solid #E7E7E7;color:#16131F"><div class="use-badge" style="background:#5F3BD1;color:#fff"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#fff"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+</svg><b>Stack</b></div>
+<div class="use-tx" style="font-size:17px">Python 표준 라이브러리 (urllib, sqlite3, xml) · 네이버 검색 API · Google News RSS · GitHub Actions cron · Next.js 정적 빌드 · gh-pages</div></div>
+</section><section class="page"><div class="hdr"><span class="lab">Project 02 · 공급망 이슈 자동 수집</span><span class="pg">Page 08</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">Project 02</span>결과와 검증 · 2/2</span>
+<h1>79일 동안 <em>35,191건</em>, 그리고 숫자로 검증한 재현율</h1></div>
+<div class="body" style="display:grid;grid-template-columns:880px 1fr;gap:40px">
+ <div style="display:flex;flex-direction:column;gap:18px">
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
+   <div class="card kpi acc" style="padding:20px 22px"><div class="num" style="font-size:50px">35,191</div><div class="k">누적 수집 기사</div></div>
+   <div class="card kpi" style="padding:20px 22px"><div class="num" style="font-size:50px">20,305</div><div class="k">RELEVANT 자동 분류</div></div>
+   <div class="card kpi" style="padding:20px 22px"><div class="num" style="font-size:50px">3,974</div><div class="k">CANDIDATE 사람 검토 후보</div></div>
+  </div>
+  <div class="card" style="flex:1"><div class="lbl">누적 수집량 · 2026.09.25 ~ 2026.12.12</div><div style="margin-top:12px"><svg viewBox="0 0 820 400" width="820" height="400"><line x1="64" x2="700" y1="360.0" y2="360.0" class="grid"/><text x="54" y="365.0" text-anchor="end" class="ax">0k</text><line x1="64" x2="700" y1="274.0" y2="274.0" class="grid"/><text x="54" y="279.0" text-anchor="end" class="ax">10k</text><line x1="64" x2="700" y1="188.0" y2="188.0" class="grid"/><text x="54" y="193.0" text-anchor="end" class="ax">20k</text><line x1="64" x2="700" y1="102.0" y2="102.0" class="grid"/><text x="54" y="107.0" text-anchor="end" class="ax">30k</text><line x1="64" x2="700" y1="16.0" y2="16.0" class="grid"/><text x="54" y="21.0" text-anchor="end" class="ax">40k</text><polygon points="64.0,360.0 64.0,356.8 72.2,351.3 80.3,347.2 88.5,342.2 96.6,337.4 104.8,333.0 112.9,328.8 121.1,324.9 129.2,322.3 137.4,320.4 145.5,316.6 153.7,312.1 161.8,307.3 170.0,302.4 178.2,298.4 186.3,295.9 194.5,293.5 202.6,288.2 210.8,283.6 218.9,280.2 227.1,276.6 235.2,272.5 243.4,269.8 251.5,267.4 259.7,263.0 267.8,258.1 276.0,253.3 284.2,249.7 292.3,246.2 300.5,243.8 308.6,242.1 316.8,238.6 324.9,234.9 333.1,231.2 341.2,226.5 349.4,221.8 357.5,219.6 365.7,217.1 373.8,212.3 382.0,206.8 390.2,202.8 398.3,200.1 406.5,195.2 414.6,192.7 422.8,191.0 430.9,188.8 439.1,181.7 447.2,176.5 455.4,171.5 463.5,167.1 471.7,164.9 479.8,162.6 488.0,157.7 496.2,152.6 504.3,147.6 512.5,142.6 520.6,138.6 528.8,136.4 536.9,134.1 545.1,129.5 553.2,125.0 561.4,120.6 569.5,116.1 577.7,112.4 585.8,110.5 594.0,108.6 602.2,104.4 610.3,100.9 618.5,96.1 626.6,91.3 634.8,89.0 642.9,85.7 651.1,83.1 659.2,77.9 667.4,73.7 675.5,68.4 683.7,64.4 691.8,59.8 700.0,57.4 700.0,360.0" fill="#5F3BD1" fill-opacity="0.12"/><polyline points="64.0,356.8 72.2,351.3 80.3,347.2 88.5,342.2 96.6,337.4 104.8,333.0 112.9,328.8 121.1,324.9 129.2,322.3 137.4,320.4 145.5,316.6 153.7,312.1 161.8,307.3 170.0,302.4 178.2,298.4 186.3,295.9 194.5,293.5 202.6,288.2 210.8,283.6 218.9,280.2 227.1,276.6 235.2,272.5 243.4,269.8 251.5,267.4 259.7,263.0 267.8,258.1 276.0,253.3 284.2,249.7 292.3,246.2 300.5,243.8 308.6,242.1 316.8,238.6 324.9,234.9 333.1,231.2 341.2,226.5 349.4,221.8 357.5,219.6 365.7,217.1 373.8,212.3 382.0,206.8 390.2,202.8 398.3,200.1 406.5,195.2 414.6,192.7 422.8,191.0 430.9,188.8 439.1,181.7 447.2,176.5 455.4,171.5 463.5,167.1 471.7,164.9 479.8,162.6 488.0,157.7 496.2,152.6 504.3,147.6 512.5,142.6 520.6,138.6 528.8,136.4 536.9,134.1 545.1,129.5 553.2,125.0 561.4,120.6 569.5,116.1 577.7,112.4 585.8,110.5 594.0,108.6 602.2,104.4 610.3,100.9 618.5,96.1 626.6,91.3 634.8,89.0 642.9,85.7 651.1,83.1 659.2,77.9 667.4,73.7 675.5,68.4 683.7,64.4 691.8,59.8 700.0,57.4" fill="none" stroke="#5F3BD1" stroke-width="2.5" stroke-linejoin="round"/><text x="64.0" y="388" text-anchor="middle" class="ax">09.25</text><text x="112.9" y="388" text-anchor="middle" class="ax">10.01</text><text x="365.7" y="388" text-anchor="middle" class="ax">11.01</text><text x="610.3" y="388" text-anchor="middle" class="ax">12.01</text><text x="700.0" y="388" text-anchor="middle" class="ax">12.12</text><circle cx="700.0" cy="57.4" r="6" fill="#5F3BD1" stroke="#fff" stroke-width="2"/><text x="712.0" y="63.4" class="val strong">35,191건</text></svg></div></div>
+ </div>
+ <div style="display:flex;flex-direction:column;gap:16px">
+  <div class="card" style="flex:1"><div class="lbl">재현율 검증 로그 · 실제 사건을 얼마나 잡았나</div>
+  <div class="h3" style="font-size:19px">로컬 87%에서 멈추지 않고 실제 API로 다시 쟀습니다</div>
+  <div style="margin-top:14px"><svg viewBox="0 0 760 318" width="100%"><text x="0" y="24" class="ax strong">R3</text><text x="44" y="24" class="ax">held-out 15건</text><rect x="210" y="8" width="420" height="22" rx="4" fill="#ECE9F6"/><rect x="210" y="8" width="197.4" height="22" rx="4" fill="#9C86E6"/><text x="642" y="26" class="val strong">47%</text><text x="210" y="50" class="note">학습셋 86% 대비 과적합 확인</text><text x="0" y="86" class="ax strong">R4</text><text x="44" y="86" class="ax">held-out 15건, 로컬</text><rect x="210" y="70" width="420" height="22" rx="4" fill="#ECE9F6"/><rect x="210" y="70" width="365.4" height="22" rx="4" fill="#9C86E6"/><text x="642" y="88" class="val strong">87%</text><text x="210" y="112" class="note">행위어근 + 무역어 공존 규칙 추가</text><text x="0" y="148" class="ax strong">R5</text><text x="44" y="148" class="ax">held-out 15건, 실API</text><rect x="210" y="132" width="420" height="22" rx="4" fill="#ECE9F6"/><rect x="210" y="132" width="222.6" height="22" rx="4" fill="#9C86E6"/><text x="642" y="150" class="val strong">53%</text><text x="210" y="174" class="note">실환경에서 20%p 이상 하락 확인</text><text x="0" y="210" class="ax strong">R8</text><text x="44" y="210" class="ax">실제 사건 12건</text><rect x="210" y="194" width="420" height="22" rx="4" fill="#ECE9F6"/><rect x="210" y="194" width="348.6" height="22" rx="4" fill="#9C86E6"/><text x="642" y="212" class="val strong">83%</text><text x="210" y="236" class="note">3단계 분류(CANDIDATE) 도입</text><text x="0" y="272" class="ax strong">R12</text><text x="44" y="272" class="ax">구조적 RED 15건</text><rect x="210" y="256" width="420" height="22" rx="4" fill="#ECE9F6"/><rect x="210" y="256" width="222.6" height="22" rx="4" fill="#5F3BD1"/><text x="642" y="274" class="val strong">53%</text><text x="210" y="298" class="note">네이버 47% + 구글 47% → OR 결합 53%</text></svg></div>
+  <div style="font-size:13px;color:#8C89A0;margin-top:2px">라운드마다 검증 세트가 다릅니다. 출처: news_validation.json</div></div>
+  <div class="card" style="padding:16px 22px"><div class="lbl">오탐 원인 제거</div><div class="t sm" style="margin-top:4px">DB 실측 감사에서 오탐 1위 키워드 '은'(조사와 충돌), '럼프'(트럼프의 일부)를 찾아 사전에서 제거했습니다.</div></div>
+ </div>
+</div>
+<div class="use"><div class="use-badge"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
+  <path d="M7 14h.01" />
+  <path d="M17 14h.01" />
+  <rect width="18" height="8" x="3" y="10" rx="2" />
+  <path d="M5 18v2" />
+  <path d="M19 18v2" />
+</svg><b>활용</b></div><div class="use-tx"><span class="use-k">현대오토에버에서 이렇게 쓰겠습니다</span>시스템을 만들고 끝내지 않고, 실제 데이터로 성능을 다시 재고 한계를 기록하는 운영 습관으로 그룹 IT 서비스의 품질 관리에 기여하겠습니다.</div></div>
+</section><section class="page"><div class="hdr"><span class="lab">Project 03 · 전북 금융사막</span><span class="pg">Page 09</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">Project 03</span>전북 금융사막 동적 대응 시스템 · 우리은행 채널 최적화 · 1/2</span>
+<h1>직선거리가 아니라 <em>실제 도로</em>로, 금융 사각지대를 다시 그렸습니다</h1></div>
+<div class="body" style="display:grid;grid-template-columns:940px 1fr;gap:40px">
+ <div class="card" style="padding:18px 20px"><div style="display:flex;justify-content:space-between;align-items:flex-start">
+   <div><div class="lbl">전북 14개 시군 · 금융 취약지수 (인구가중)</div><div class="h3" style="font-size:19px">고창 41.7 · 장수 39.9 · 부안 38.5 순, 전주 7.9</div></div>
+   <div style="display:flex;gap:4px;align-items:center;font-size:12px;color:#6B6880">낮음<span style="width:26px;height:12px;background:#EEEAFB;display:inline-block;border-radius:2px"></span><span style="width:26px;height:12px;background:#C9BEF2;display:inline-block;border-radius:2px"></span><span style="width:26px;height:12px;background:#9C86E6;display:inline-block;border-radius:2px"></span><span style="width:26px;height:12px;background:#6E4FD8;display:inline-block;border-radius:2px"></span><span style="width:26px;height:12px;background:#3E2496;display:inline-block;border-radius:2px"></span>높음</div></div>
+   <div style="margin-top:2px;display:flex;justify-content:center"><svg viewBox="55 40 450 252" width="900" height="504"><path d="M163.7,240.8L165.9,240.7L171.1,232.4L173.9,225.2L176.4,220.9L177.8,223.8L179.1,224.3L178.4,222.6L179.3,222.3L180.4,220.1L183.9,218.0L185.6,218.2L185.8,217.5L189.1,217.8L189.6,218.2L189.2,219.5L189.8,219.6L190.6,217.6L191.1,217.9L190.9,216.8L192.4,217.1L193.4,216.1L192.9,215.6L193.4,215.3L193.9,215.7L198.2,214.9L201.2,216.0L200.7,218.0L201.4,219.1L201.1,217.7L202.4,215.3L201.9,215.0L204.9,211.4L205.7,207.9L207.9,208.5L208.4,207.1L210.0,206.7L213.2,207.6L217.8,212.9L219.0,213.4L219.4,214.7L219.4,213.4L217.5,212.1L217.0,209.2L220.0,207.6L223.3,208.3L226.3,206.8L231.1,207.5L234.0,208.7L234.4,207.8L235.2,208.5L237.4,207.0L238.9,207.9L240.7,210.8L239.2,212.4L240.0,214.0L239.1,215.2L238.8,218.5L241.6,221.0L238.4,223.7L238.7,224.7L240.9,225.5L240.4,228.7L239.4,229.5L240.8,232.5L241.3,236.5L239.1,236.9L235.7,241.2L234.1,240.5L233.3,241.5L234.7,243.9L235.7,244.2L236.5,245.3L236.4,248.9L237.0,250.6L235.7,250.9L234.8,252.7L232.9,254.2L229.8,255.2L229.8,255.7L231.4,256.6L231.9,259.8L231.7,261.5L229.7,264.3L228.6,264.9L225.7,264.7L224.4,268.9L222.7,268.5L221.3,270.5L220.6,269.7L217.0,268.4L216.5,270.0L215.5,270.4L215.7,271.6L213.9,274.9L211.9,275.1L212.5,275.8L212.0,277.2L207.9,276.7L202.9,272.7L201.5,274.2L199.0,274.0L198.2,274.5L197.6,277.7L198.0,278.2L199.5,277.7L199.6,279.4L198.4,282.3L196.6,281.3L195.7,279.7L193.7,279.8L190.8,278.7L186.5,280.5L186.0,279.0L184.6,278.3L184.0,275.6L182.4,274.8L184.0,269.0L182.5,266.8L182.3,265.2L180.2,266.1L178.6,268.5L177.9,268.4L177.6,267.4L178.4,266.3L178.8,262.1L176.3,260.9L175.6,258.9L174.3,258.5L177.3,256.0L177.6,251.6L175.1,248.8L174.9,247.3L174.1,246.5L172.7,247.6L171.4,247.6L168.3,246.9L167.4,244.8L163.7,245.4L163.6,244.6L165.3,241.3L163.7,240.8Z" fill="#3E2496" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M267.6,82.9L271.2,87.5L274.1,88.3L274.4,89.3L273.9,92.2L272.8,93.3L272.9,94.8L271.4,95.7L271.6,97.4L267.5,100.5L268.9,100.9L269.5,102.1L267.0,104.0L266.0,107.7L261.7,112.4L258.0,112.3L254.2,115.6L246.1,118.3L246.1,123.3L241.1,123.7L238.6,122.7L220.5,125.3L220.1,119.9L218.5,121.5L212.5,121.2L210.1,120.5L210.0,119.1L209.8,120.5L207.9,120.0L206.2,120.7L206.0,120.0L206.7,119.3L205.8,112.2L206.1,108.8L207.4,105.8L207.1,105.1L202.2,103.9L202.0,103.4L200.8,103.6L200.7,116.0L195.8,115.6L193.5,113.6L193.2,112.5L190.5,112.5L190.8,110.7L189.7,109.6L190.0,107.7L188.7,107.3L180.5,131.0L180.9,132.3L180.3,134.4L174.5,141.1L172.2,140.5L172.7,138.8L170.4,140.0L171.0,141.3L170.2,142.4L169.9,141.8L169.2,142.2L169.0,140.4L168.0,140.6L168.0,140.1L169.3,139.7L168.5,138.7L169.6,139.4L170.1,139.0L168.2,137.6L168.3,136.7L167.5,136.4L168.0,135.5L170.3,135.4L171.9,137.3L175.1,138.0L178.6,133.6L177.5,131.5L180.0,131.2L188.3,106.3L187.6,106.0L187.2,107.5L186.6,106.8L187.7,104.6L186.7,104.5L185.9,103.4L185.9,96.7L185.0,96.6L184.0,95.9L186.1,96.4L186.3,98.3L186.9,98.3L186.9,96.3L202.9,95.4L207.4,95.4L207.6,97.3L209.0,97.2L208.6,95.3L212.7,95.1L216.6,93.8L222.3,93.7L224.7,92.8L227.4,90.8L232.4,93.7L234.1,93.4L236.6,91.7L238.6,86.6L237.1,85.8L235.4,86.1L236.9,82.3L240.0,82.3L241.8,81.3L249.9,80.1L253.3,75.8L257.7,75.0L263.2,72.9L264.0,77.0L265.0,77.6L264.4,80.6L267.6,82.9ZM68.4,54.7L67.6,57.0L66.7,54.5L65.7,54.0L65.3,54.3L66.0,56.0L64.5,57.0L64.2,56.0L63.1,56.2L62.0,52.5L64.7,52.6L66.4,53.7L67.9,53.8L68.4,54.7ZM166.2,141.9L166.4,141.1L167.8,141.4L166.3,143.8L163.8,145.8L163.3,145.0L162.4,145.8L161.1,144.5L162.5,141.6L165.2,143.4L165.4,141.7L165.8,141.5L165.6,142.4L165.9,142.5L166.6,142.4L166.2,141.9ZM158.6,135.3L161.3,135.6L162.1,136.6L161.9,137.4L164.0,139.0L161.1,138.1L160.4,140.0L161.9,140.5L161.8,141.9L160.1,142.7L160.4,142.0L159.8,142.1L159.5,141.4L158.6,142.8L158.5,141.4L160.3,139.8L160.9,137.8L159.2,136.4L157.9,136.8L158.6,135.3ZM226.3,90.6L224.7,92.2L222.5,93.2L216.1,92.8L216.6,91.9L221.5,91.7L226.3,90.6ZM170.2,159.3L171.2,162.1L170.5,162.3L170.1,163.8L169.4,163.9L168.8,163.0L169.4,161.2L167.1,160.3L167.0,159.7L168.7,158.3L170.2,159.3ZM192.0,76.8L193.1,76.2L193.9,76.7L194.3,78.6L193.6,80.4L190.2,78.9L191.2,78.0L191.2,76.2L192.0,76.8Z" fill="#C9BEF2" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M258.0,112.3L259.9,112.6L260.3,114.6L262.0,115.7L265.2,114.0L268.6,113.9L269.2,113.4L273.0,116.5L277.3,114.5L278.0,113.3L282.5,115.0L282.5,113.7L283.4,112.8L283.5,115.0L284.7,116.8L286.8,117.3L287.2,118.3L288.5,117.7L290.6,118.4L291.2,119.6L292.6,120.0L291.7,120.7L291.9,121.8L293.1,122.1L294.9,124.2L294.6,127.9L295.3,132.2L292.1,137.3L292.8,140.9L297.5,145.2L299.7,144.7L300.9,145.7L302.6,145.6L302.5,146.4L305.6,147.5L307.4,147.4L309.8,151.9L307.5,153.5L307.5,154.3L305.1,155.1L304.4,157.2L308.7,159.4L309.0,161.5L310.7,162.7L312.5,165.6L311.4,166.9L309.8,167.3L306.9,171.4L306.6,172.2L308.4,174.3L308.5,175.5L306.6,181.0L305.6,181.4L304.1,181.0L302.1,181.9L300.8,181.5L299.9,182.1L298.3,181.5L296.6,179.3L294.0,178.2L293.5,176.7L291.1,175.6L291.2,172.2L288.8,168.7L285.7,166.8L282.3,165.8L280.3,166.8L278.6,166.5L278.5,167.1L276.2,162.5L274.1,160.2L269.8,157.8L267.5,157.5L267.8,158.0L266.8,157.9L266.0,156.4L264.4,156.6L264.9,158.0L266.5,159.2L266.4,161.1L263.1,164.9L257.6,165.1L254.2,167.2L254.7,168.2L254.3,168.6L253.7,168.0L253.3,168.9L253.0,167.8L250.9,168.1L250.7,167.3L251.6,167.0L252.0,165.4L251.7,165.0L250.5,166.0L251.0,164.4L249.0,165.1L250.0,163.9L249.4,163.4L249.5,159.9L247.8,160.6L247.1,157.6L244.2,158.1L239.8,145.7L225.2,141.1L223.8,137.6L223.5,133.1L222.0,133.0L220.5,125.3L238.6,122.7L241.1,123.7L246.1,123.3L246.1,118.3L254.2,115.6L258.0,112.3ZM176.9,140.4L184.8,161.4L185.6,161.9L185.6,163.2L185.0,163.1L176.8,141.3L176.0,140.7L177.4,139.8L176.9,140.4Z" fill="#3E2496" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M385.7,211.5L388.5,214.3L392.1,213.9L392.4,215.2L395.0,217.1L395.8,215.4L398.2,215.4L399.1,216.9L403.9,218.8L403.7,220.7L406.0,222.2L406.4,224.2L408.7,225.8L409.3,228.7L411.8,229.4L411.7,232.1L408.8,233.7L411.5,235.6L415.0,236.1L415.8,237.1L419.6,235.5L419.1,233.7L420.0,230.7L423.7,227.7L423.7,224.4L421.7,223.0L421.1,221.4L422.1,215.5L423.4,215.1L424.8,213.3L426.0,213.3L427.5,215.1L430.3,216.9L430.9,218.3L432.5,218.1L433.4,218.9L434.7,218.3L433.9,219.5L434.0,221.2L435.2,222.5L435.9,222.5L436.0,224.9L438.2,228.0L439.6,228.8L439.9,232.0L436.5,234.2L436.5,239.4L438.4,242.2L439.8,241.6L442.1,242.7L444.2,242.3L445.0,243.2L443.0,246.0L443.1,248.2L441.9,251.8L441.1,252.0L438.8,255.1L436.5,256.0L434.0,260.0L434.1,262.2L430.6,265.2L431.0,268.0L433.5,271.8L433.0,274.4L430.0,276.5L429.4,278.4L427.1,279.9L425.0,280.9L423.2,281.0L420.8,278.2L418.1,277.4L415.2,275.6L414.8,274.0L412.6,273.5L411.2,271.1L409.4,270.4L406.1,267.3L405.2,266.9L402.4,267.3L400.7,265.8L399.0,265.4L396.2,265.9L395.3,266.7L392.9,266.6L392.4,265.8L391.4,266.1L387.8,269.4L385.0,275.8L383.3,277.2L382.8,278.8L381.4,279.9L381.3,281.4L379.5,282.8L378.5,282.4L377.4,280.1L375.7,279.5L372.6,277.3L367.3,279.3L367.0,280.4L365.7,281.4L362.3,282.2L358.3,279.7L350.7,279.9L344.9,274.1L342.2,273.9L340.6,278.6L339.9,279.1L337.5,278.8L334.9,277.1L334.3,276.1L334.2,274.2L334.8,273.3L336.5,272.5L334.8,271.6L335.0,269.9L336.2,267.8L338.1,267.6L341.2,264.2L341.5,263.6L340.6,263.0L340.9,262.2L343.7,256.1L348.4,256.0L349.5,251.0L350.8,249.9L351.4,248.3L354.5,250.0L355.5,248.9L356.9,249.2L358.5,248.5L359.6,246.6L360.2,243.3L363.6,238.2L362.1,232.6L363.1,229.4L363.6,229.1L365.1,229.9L366.3,229.4L368.1,230.4L369.9,229.1L372.4,228.9L373.3,227.9L372.6,224.6L369.0,221.1L369.0,220.5L369.7,221.0L370.7,220.7L371.3,218.4L371.8,218.4L371.4,216.6L368.3,215.1L368.5,213.4L371.8,214.0L373.9,211.9L376.0,212.8L378.5,215.1L382.9,215.2L383.6,214.7L382.9,213.5L384.2,211.8L385.7,211.5Z" fill="#6E4FD8" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M438.1,71.6L439.1,74.1L440.3,74.6L441.7,79.5L443.6,79.4L444.4,78.6L443.7,75.9L448.0,72.7L448.4,74.0L449.4,73.8L449.4,77.4L450.9,80.3L453.5,80.2L454.8,81.2L458.3,81.1L459.8,83.2L461.1,81.8L462.6,83.4L464.3,83.1L464.6,84.1L463.8,85.8L465.1,86.6L468.8,85.4L470.2,86.0L473.1,82.7L476.5,82.2L479.8,80.2L484.8,79.2L485.4,80.9L486.5,81.3L487.8,83.2L490.2,83.7L490.0,87.5L490.6,89.2L489.9,90.8L493.9,93.6L494.1,94.2L493.1,95.5L494.6,96.1L496.0,101.8L498.0,103.9L496.9,106.3L491.5,109.6L491.6,112.2L492.9,113.5L492.2,114.9L490.9,114.8L488.6,116.5L486.4,115.8L486.2,118.4L484.5,120.3L485.1,122.7L484.6,123.8L483.6,123.7L483.2,124.3L482.5,126.9L479.1,126.3L476.2,130.4L474.1,129.0L469.5,131.2L468.0,133.3L466.1,134.7L463.6,135.1L460.6,133.0L459.2,135.6L459.3,137.8L458.1,139.1L457.3,141.7L456.2,141.8L456.0,143.8L455.0,146.0L450.6,148.6L448.0,146.5L447.7,144.2L445.5,142.5L444.1,142.6L442.4,140.3L440.5,142.1L438.6,142.0L435.8,140.2L434.8,141.2L433.7,140.0L432.9,138.7L433.2,136.7L432.5,134.1L433.7,132.2L432.1,129.0L431.0,129.2L427.9,125.4L427.7,124.0L428.8,123.2L428.5,122.9L426.6,122.8L426.0,123.7L424.4,124.3L422.4,123.5L424.7,118.3L422.9,115.4L421.0,114.2L419.8,111.4L417.8,111.2L416.5,108.6L417.5,107.4L418.0,104.8L416.4,102.7L416.1,101.1L413.2,98.1L413.9,96.1L411.9,96.3L411.1,94.2L413.7,91.5L413.7,90.0L412.8,87.9L414.6,86.9L413.7,84.6L414.3,82.9L413.9,81.1L412.8,80.5L412.7,78.8L416.4,79.5L417.5,81.0L420.5,81.5L422.4,83.7L424.2,82.6L425.8,82.9L428.1,86.8L429.6,86.8L430.5,89.8L431.1,89.9L432.3,87.9L431.8,84.8L430.5,83.9L430.5,83.1L433.2,83.3L434.1,82.6L434.5,81.3L435.9,81.9L437.0,81.2L435.4,80.3L434.9,78.4L432.7,79.0L432.2,78.5L432.7,72.3L433.4,71.5L438.1,71.6Z" fill="#6E4FD8" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M224.5,145.2L227.1,145.6L225.2,141.1L239.8,145.7L244.2,158.1L247.1,157.6L247.8,160.6L249.5,159.9L249.4,163.4L250.0,163.9L249.0,165.1L251.0,164.4L250.7,166.1L251.8,164.9L250.9,168.1L253.0,167.8L253.2,169.0L254.0,168.1L253.9,169.1L255.8,171.4L255.5,172.2L257.1,173.1L257.1,173.6L256.5,173.3L255.7,176.0L254.4,176.8L254.0,178.0L251.1,177.2L249.9,177.7L249.2,179.1L247.4,176.6L245.2,179.3L244.1,179.1L241.8,176.9L240.0,179.8L239.5,182.9L237.8,181.5L236.9,181.2L236.6,182.4L235.2,181.6L233.8,186.0L231.3,186.6L230.4,191.1L229.8,191.5L230.3,193.2L229.7,197.0L230.6,204.4L229.2,204.4L228.8,205.0L228.7,206.7L229.2,207.3L226.0,206.8L223.3,208.3L220.0,207.6L219.0,208.1L217.2,206.4L216.3,203.9L215.5,203.4L214.1,205.1L207.2,202.9L203.6,203.6L201.1,202.4L199.4,203.0L196.9,202.3L193.0,203.7L190.6,203.9L190.4,203.4L186.6,205.2L183.7,204.8L183.9,203.3L183.4,202.9L182.4,204.2L182.7,205.2L181.9,205.2L179.7,203.9L179.7,203.3L178.2,203.3L177.2,202.2L177.1,200.6L175.1,198.7L173.1,198.6L173.1,199.8L172.5,199.7L172.7,197.7L172.0,196.7L171.0,196.5L171.7,194.2L173.3,194.2L173.2,192.9L171.9,192.9L173.2,191.6L173.0,190.7L172.7,189.7L171.5,190.1L170.6,189.5L170.7,188.9L172.3,188.4L172.5,187.4L175.9,186.9L179.3,183.6L179.9,183.6L179.8,184.5L180.0,183.7L184.3,180.1L185.0,178.4L185.8,177.8L186.3,178.7L187.8,174.6L193.0,172.6L187.9,165.1L187.0,164.2L187.3,165.0L186.5,164.4L185.9,162.9L187.6,163.4L193.4,172.4L195.4,173.6L195.9,175.7L196.6,174.5L195.8,174.0L196.2,173.6L194.5,169.6L198.3,168.0L199.2,164.7L201.4,160.7L205.8,159.2L197.1,150.9L203.5,143.1L206.1,141.4L213.4,139.7L224.5,145.2ZM135.9,192.9L138.5,196.0L137.4,197.9L136.0,198.9L135.5,200.3L132.5,201.0L130.1,204.6L127.0,205.5L126.4,206.8L127.5,207.9L126.6,207.6L125.0,205.9L124.6,204.2L123.6,204.1L124.4,203.4L123.5,203.2L123.2,202.4L124.5,201.6L125.3,202.6L125.8,201.8L128.3,201.6L127.9,200.7L125.2,200.7L125.4,199.1L126.8,200.2L128.8,199.1L127.6,197.5L128.5,197.3L128.4,196.5L129.4,197.7L129.9,197.1L130.9,197.3L131.0,196.7L129.5,195.4L129.4,194.1L130.4,195.0L131.5,194.8L133.0,197.5L133.7,197.7L134.2,195.5L135.7,195.4L135.4,195.0L135.0,193.4L136.1,194.2L136.0,193.3L135.3,193.3L135.9,192.9Z" fill="#3E2496" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M263.1,238.4L261.2,234.9L261.0,233.4L261.4,233.1L264.0,233.4L265.7,232.0L267.6,233.7L269.6,233.1L273.1,234.2L275.2,232.6L276.4,233.5L278.2,232.8L278.2,231.1L279.5,230.4L278.2,229.2L277.7,225.9L276.9,225.2L276.5,222.6L277.2,221.0L278.2,221.3L279.0,220.2L281.0,219.7L281.8,218.8L281.7,217.2L284.4,214.3L287.1,212.4L288.3,212.7L288.7,214.6L291.2,217.7L291.8,216.9L297.1,215.2L297.9,218.0L301.6,220.0L302.4,221.7L304.0,222.1L304.1,224.7L305.0,225.4L306.4,225.0L307.8,223.5L309.5,224.2L309.9,225.2L311.4,226.1L312.5,225.8L313.4,226.4L317.1,225.4L318.9,226.9L321.9,227.1L323.0,230.2L323.0,231.8L324.5,234.5L324.3,236.4L324.9,236.8L325.2,238.6L329.9,238.3L331.7,239.2L332.8,237.6L332.2,235.9L332.9,234.9L336.9,231.4L340.2,230.8L342.2,231.4L344.7,235.2L346.3,234.3L347.9,232.4L348.8,232.5L351.2,233.7L352.2,235.1L352.9,234.8L354.0,235.6L356.9,234.0L358.7,234.8L360.1,234.2L362.4,234.3L363.7,237.5L360.2,243.3L359.6,246.6L358.4,248.6L355.5,248.9L354.5,250.0L351.4,248.3L350.8,249.9L349.5,251.0L348.4,256.0L343.7,256.1L340.9,262.2L340.6,263.0L341.5,263.6L341.2,264.2L338.1,267.6L336.2,267.8L335.0,269.9L334.8,271.6L336.5,272.6L331.6,274.9L331.0,274.3L328.9,275.7L325.7,279.1L325.4,280.8L321.9,281.0L320.9,282.4L318.6,283.4L316.2,283.5L310.5,280.3L307.8,280.1L306.4,278.5L304.0,278.6L302.2,277.2L304.0,275.1L304.3,272.1L305.0,271.9L306.6,273.2L308.4,272.3L307.7,270.7L308.3,269.0L307.2,267.6L308.5,265.2L306.9,263.9L307.1,262.2L305.6,260.4L303.6,261.9L301.4,261.1L301.5,260.0L298.8,257.1L298.7,255.6L302.0,256.0L303.2,255.0L302.8,253.6L304.4,248.3L302.7,246.3L301.7,246.8L301.0,246.2L300.5,237.2L298.1,237.8L295.9,239.6L293.3,237.7L292.6,238.2L292.2,239.7L292.7,241.1L291.4,244.6L289.3,245.4L288.4,248.2L286.1,247.9L285.9,250.0L287.1,253.5L287.1,255.5L284.2,256.9L282.2,256.4L279.4,257.1L277.9,257.0L276.9,255.8L277.4,253.8L273.9,254.9L274.1,252.0L273.6,251.1L272.0,251.2L271.7,249.9L270.7,249.7L271.0,247.2L269.5,246.3L269.6,245.5L271.2,244.2L269.9,243.6L269.3,242.2L266.4,241.2L265.8,240.0L263.1,238.4Z" fill="#9C86E6" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M313.8,194.4L313.1,192.9L314.0,191.2L313.1,189.9L313.1,185.7L310.8,183.8L311.4,181.6L307.3,179.0L308.5,174.8L306.6,172.2L306.9,171.4L309.8,167.3L312.5,165.8L312.4,164.4L313.6,162.7L314.6,162.4L314.6,160.4L316.1,158.3L319.1,159.2L322.5,157.4L323.8,156.0L326.0,156.4L326.0,155.1L326.9,154.2L326.7,152.3L329.5,149.8L333.3,152.1L335.2,151.0L337.0,152.4L337.8,152.2L338.2,149.0L344.4,142.9L345.1,139.8L345.8,139.2L342.6,139.8L340.5,138.2L339.9,137.2L340.4,134.0L337.8,130.4L337.4,128.6L335.9,128.9L334.7,130.3L331.1,130.4L329.3,125.7L327.2,123.4L325.9,118.7L324.0,117.0L320.0,116.8L318.3,118.0L312.7,119.4L312.8,119.8L311.9,119.7L311.3,118.2L307.0,117.4L306.2,119.1L304.4,119.6L302.8,118.0L301.9,118.1L301.8,116.9L300.6,115.8L301.4,115.0L299.7,112.7L301.5,112.3L302.7,110.4L305.7,111.5L308.3,113.2L310.6,111.4L311.4,111.6L314.1,108.9L314.6,106.4L317.2,101.1L316.7,98.6L318.0,93.8L317.5,91.2L321.6,88.5L321.6,86.7L320.6,84.3L319.4,83.3L319.9,82.7L319.5,81.5L323.0,77.4L324.8,74.2L322.9,71.8L323.5,70.5L323.5,67.4L324.4,66.0L326.9,65.0L328.0,66.6L331.4,66.8L333.6,64.0L334.4,63.8L336.3,65.7L337.9,66.3L338.9,65.6L338.5,64.7L339.2,64.1L339.5,62.3L341.0,62.2L342.8,63.3L344.2,62.6L344.8,62.9L347.9,66.5L349.3,67.1L350.6,65.9L348.8,63.8L348.6,62.1L350.1,58.8L351.8,58.9L352.9,60.0L355.1,60.4L357.5,59.1L359.4,58.8L360.2,56.1L361.2,55.5L362.0,55.3L364.2,57.2L365.0,57.0L365.9,54.0L369.4,54.0L370.6,57.2L372.1,57.9L373.1,60.1L371.5,62.9L372.0,63.9L374.3,65.4L373.6,67.5L374.6,69.0L374.1,70.9L375.1,71.2L375.2,71.9L374.4,73.1L374.3,75.0L376.9,78.0L377.3,80.5L378.3,81.6L377.8,83.9L376.9,84.5L375.9,84.2L374.3,86.9L375.0,92.4L372.6,93.1L371.9,94.6L370.3,95.9L370.2,97.9L371.0,98.8L370.7,101.4L372.6,104.0L371.4,106.7L372.2,108.1L371.7,110.2L372.0,112.8L372.8,114.1L369.5,115.4L367.9,115.4L368.2,125.0L365.3,126.5L364.9,127.9L365.7,128.4L366.2,130.2L365.3,132.2L363.1,133.9L362.6,136.9L363.0,138.5L360.0,140.5L360.3,141.8L359.5,143.1L361.3,145.1L358.7,146.1L357.7,147.3L354.8,147.9L355.0,150.3L354.2,151.5L352.7,151.7L351.9,153.7L350.3,154.6L348.2,157.4L348.5,159.6L350.1,161.4L349.7,163.1L350.7,163.9L349.5,167.9L351.4,174.7L348.5,176.0L347.0,175.6L347.5,173.8L346.2,172.0L343.4,169.5L339.8,169.8L339.4,166.5L337.6,165.4L337.4,164.8L335.4,164.3L335.0,163.1L333.0,162.5L330.8,164.1L329.6,165.8L327.4,165.9L324.4,167.5L323.9,172.2L322.3,173.9L322.2,175.1L321.2,175.2L321.0,178.4L321.6,180.5L322.5,181.3L321.8,184.1L323.5,187.4L322.7,188.0L322.7,189.3L321.4,190.7L320.9,190.3L319.8,191.2L316.7,195.0L313.8,194.4ZM299.5,128.7L300.8,131.2L304.3,130.6L305.7,134.0L306.4,134.2L306.3,136.0L304.8,136.0L304.6,137.6L308.4,138.3L307.9,139.1L308.7,141.1L307.8,144.6L307.8,147.6L305.6,147.5L302.5,146.4L302.6,145.6L300.9,145.7L299.7,144.7L297.5,145.2L292.8,140.9L292.1,137.3L295.3,132.2L294.7,126.8L297.0,128.4L299.3,126.6L299.5,128.7Z" fill="#C9BEF2" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M292.5,49.2L294.8,48.2L295.0,49.2L296.1,49.5L297.1,48.7L298.2,51.6L299.0,52.1L302.5,51.7L303.1,49.4L303.7,49.5L303.7,52.5L306.0,54.1L306.2,54.8L307.7,55.3L307.3,57.5L306.3,58.1L307.1,63.9L307.7,64.5L307.2,65.3L308.4,65.2L309.6,66.5L310.3,66.5L313.8,70.1L314.5,69.2L316.4,69.0L321.0,72.4L322.9,71.8L324.8,74.2L323.0,77.4L319.5,81.5L319.9,82.7L319.4,83.3L320.6,84.3L321.6,86.7L321.6,88.5L317.5,91.2L318.0,93.8L316.7,98.6L317.2,101.1L314.6,106.4L314.1,108.9L311.4,111.6L310.6,111.4L308.3,113.2L305.7,111.5L302.5,110.4L301.5,112.2L299.7,112.7L301.4,115.0L300.6,115.8L301.8,116.9L301.9,118.1L299.4,118.0L293.4,119.3L293.6,120.4L292.4,122.0L291.7,120.8L292.6,120.0L291.2,119.6L290.6,118.4L288.5,117.7L287.2,118.3L286.8,117.3L284.7,116.8L283.5,115.0L283.4,112.8L282.5,113.7L282.5,115.0L278.0,113.3L277.3,114.5L273.3,116.4L269.2,113.4L268.6,113.9L265.2,114.0L262.0,115.7L261.3,115.5L260.1,114.2L259.9,112.6L261.1,112.0L261.7,112.4L266.0,107.7L267.0,104.0L269.5,102.1L268.9,100.9L267.5,100.5L271.6,97.4L271.4,95.7L272.9,94.8L272.8,93.3L273.8,92.4L274.3,90.6L274.3,88.5L271.2,87.5L267.4,82.5L264.4,80.6L265.0,77.6L264.0,77.0L263.1,74.1L263.2,72.9L264.5,71.0L265.3,59.1L267.2,53.4L270.1,50.3L272.1,50.7L274.2,52.1L275.6,52.1L278.3,50.3L280.5,47.7L283.9,46.5L285.3,46.6L288.5,48.8L292.5,49.2Z" fill="#C9BEF2" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M354.2,151.5L354.4,152.4L353.0,153.8L352.9,155.5L354.9,157.9L356.3,161.1L356.4,162.6L357.8,163.7L357.6,164.7L359.1,168.0L358.5,171.5L359.3,173.2L357.9,176.5L360.1,177.7L362.0,177.1L364.5,179.2L365.8,183.0L366.8,183.8L368.6,182.6L371.1,182.5L373.2,181.5L374.5,182.1L375.1,183.9L378.1,182.8L378.2,185.6L380.6,185.4L381.5,186.4L382.8,186.2L387.3,189.2L389.5,189.0L390.5,191.0L390.0,192.3L391.3,194.5L388.9,196.5L378.9,196.9L376.9,198.9L377.4,201.1L376.7,204.3L377.9,205.1L378.3,207.1L374.8,209.7L374.9,212.1L373.8,211.9L371.8,214.0L370.3,214.1L369.2,213.1L368.3,213.6L368.3,215.1L371.7,217.1L371.8,218.4L371.3,218.4L370.7,220.7L369.7,221.0L369.0,220.5L369.0,221.1L372.6,224.7L373.3,227.9L372.4,228.9L369.9,229.1L368.1,230.4L366.3,229.4L365.1,229.9L363.5,229.1L362.1,232.3L362.4,234.3L360.1,234.2L358.7,234.8L356.9,234.0L354.6,235.6L352.9,234.8L352.2,235.1L350.8,233.3L347.9,232.4L346.3,234.3L344.7,235.2L341.8,231.1L338.5,230.9L336.9,231.4L332.3,235.6L332.8,237.6L331.7,239.2L329.9,238.3L325.2,238.6L324.9,236.8L324.3,236.4L324.5,234.5L323.0,231.8L323.0,230.2L321.9,227.1L318.9,226.9L317.4,225.5L317.5,222.7L315.6,222.3L314.3,224.1L314.1,223.7L313.9,222.9L314.8,222.4L315.4,219.7L316.6,218.8L319.0,219.1L319.1,218.4L317.1,216.3L311.7,214.1L313.6,209.5L311.6,204.7L316.0,203.1L316.3,201.8L315.5,199.3L313.3,196.4L313.5,194.7L316.7,195.0L319.8,191.2L320.9,190.3L321.4,190.7L322.7,189.3L322.7,188.0L323.5,187.4L321.8,184.1L322.5,181.3L321.6,180.5L321.0,178.4L321.2,175.2L322.2,175.1L322.3,173.9L323.9,172.2L324.4,167.5L327.4,165.9L329.6,165.8L330.8,164.1L333.0,162.5L335.0,163.1L335.4,164.3L337.4,164.8L337.6,165.4L339.4,166.5L339.8,169.8L343.4,169.5L346.2,172.0L347.5,173.8L347.0,175.6L348.5,176.0L351.4,174.8L350.7,170.6L349.5,167.9L350.7,163.9L349.7,163.1L350.1,161.4L348.5,159.6L348.2,157.4L350.3,154.6L351.9,153.7L352.7,151.7L354.2,151.5Z" fill="#6E4FD8" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M432.9,138.7L434.8,141.2L435.8,140.2L438.6,142.0L440.5,142.1L442.4,140.3L444.1,142.6L445.5,142.5L447.7,144.2L448.0,146.5L450.6,148.6L447.2,151.5L446.0,154.0L443.8,153.2L442.6,154.8L442.4,161.5L441.8,162.6L442.4,166.1L441.6,168.6L441.9,170.2L441.1,171.3L439.3,171.9L439.4,172.6L438.4,173.3L437.3,176.6L437.2,180.6L434.7,182.9L434.8,184.9L433.2,186.5L432.7,187.8L432.8,189.1L433.7,190.1L433.7,191.8L436.2,195.5L433.0,196.4L432.3,197.7L431.1,198.3L430.9,200.9L429.9,202.0L430.7,205.0L429.6,205.7L429.3,206.8L427.3,207.9L425.7,210.3L424.6,213.6L423.4,215.1L422.1,215.5L421.1,221.4L421.7,223.0L423.7,224.4L423.7,227.7L420.0,230.7L419.1,233.7L419.6,235.5L415.8,237.1L415.0,236.1L411.5,235.6L408.8,233.7L411.7,232.1L411.8,229.4L409.3,228.7L408.7,225.8L406.4,224.2L406.0,222.2L403.9,221.1L403.9,218.8L402.9,218.1L399.1,216.9L398.2,215.4L395.8,215.4L395.0,217.1L392.4,215.2L392.1,213.9L388.5,214.3L385.6,211.4L384.3,211.6L382.9,213.5L383.6,214.7L383.2,215.1L379.5,215.5L375.1,212.4L374.6,210.9L375.4,209.1L378.3,207.1L377.9,205.1L376.7,204.3L377.4,201.1L376.9,198.9L378.9,196.9L388.9,196.5L391.3,194.5L392.7,195.4L395.2,195.4L397.1,194.5L398.6,194.7L398.9,192.6L398.1,190.2L399.7,187.6L399.8,185.5L400.6,184.4L397.6,181.9L396.6,180.0L398.2,177.2L397.7,174.9L400.6,172.3L400.2,167.9L401.9,166.8L404.5,162.8L410.7,158.0L408.5,153.3L408.1,151.5L408.6,149.1L408.1,147.7L410.4,142.0L413.1,141.1L415.3,143.5L417.5,143.1L418.9,145.3L421.4,146.7L423.3,147.0L426.3,144.5L426.9,143.0L427.9,143.9L428.3,143.5L429.6,137.1L432.3,134.6L433.2,136.7L432.9,138.7Z" fill="#3E2496" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M342.0,144.9L340.6,147.0L338.2,149.0L337.8,152.2L337.0,152.4L335.2,151.0L333.3,152.1L329.5,149.8L326.7,152.3L326.9,154.2L326.0,155.1L326.0,156.4L323.8,156.0L322.5,157.4L319.1,159.2L316.1,158.3L314.6,160.4L314.6,162.4L313.6,162.7L312.2,164.9L311.7,164.6L310.7,162.7L309.0,161.5L308.7,159.4L304.4,157.4L305.1,155.1L307.5,154.3L307.5,153.5L309.8,151.9L309.0,149.9L307.8,149.0L307.8,144.6L308.7,141.1L307.9,139.1L308.4,138.3L304.5,137.5L304.8,136.0L306.3,136.0L306.4,134.2L305.7,134.0L304.3,130.6L300.8,131.2L299.3,129.1L299.3,126.6L297.0,128.4L294.7,126.8L294.9,124.2L292.7,121.8L293.6,120.4L293.4,119.3L302.4,117.9L304.1,119.5L305.3,119.6L307.1,117.4L311.3,118.2L311.9,119.7L312.8,119.8L312.7,119.4L318.3,118.0L320.0,116.8L324.0,117.0L325.9,118.7L327.2,123.4L329.3,125.7L331.1,130.4L334.7,130.3L335.9,128.9L337.4,128.6L337.8,130.4L340.4,134.0L339.9,137.2L340.5,138.2L342.6,139.8L345.8,139.2L345.1,139.8L344.4,142.9L342.0,144.9Z" fill="#EEEAFB" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M266.8,157.9L267.8,158.0L267.5,157.5L269.8,157.8L274.1,160.2L276.2,162.5L278.5,167.1L278.6,166.5L280.3,166.8L282.3,165.8L285.7,166.8L288.8,168.7L291.2,172.2L291.1,175.6L293.5,176.7L294.0,178.2L296.6,179.3L298.3,181.5L299.9,182.1L300.8,181.5L302.1,181.9L304.4,180.9L305.6,181.4L306.6,181.0L307.3,179.0L311.4,181.6L310.8,183.8L313.1,185.7L313.1,189.9L314.0,191.2L313.1,192.9L313.8,194.4L313.3,196.4L315.5,199.3L316.3,201.8L316.0,203.1L311.6,204.7L313.6,209.5L311.7,214.1L317.1,216.3L319.0,217.8L319.0,219.1L316.6,218.8L315.4,219.7L314.8,222.4L313.9,222.9L314.3,224.1L315.6,222.3L317.5,222.7L317.4,225.5L313.4,226.4L312.5,225.8L311.4,226.1L309.9,225.2L309.5,224.2L307.8,223.5L306.4,225.0L305.0,225.4L304.1,224.7L304.0,222.1L302.4,221.7L301.6,220.0L297.9,218.0L297.1,215.2L291.8,216.9L291.2,217.7L288.7,214.6L288.3,212.7L287.1,212.4L284.4,214.3L281.7,217.2L281.8,218.8L281.0,219.7L279.0,220.2L278.2,221.3L277.2,221.0L276.5,222.6L276.9,225.2L277.7,225.9L278.2,229.2L279.5,230.4L278.2,231.1L277.8,233.1L276.4,233.5L275.2,232.6L273.1,234.2L269.6,233.1L267.7,233.8L265.7,232.0L264.0,233.4L261.0,233.4L262.3,237.8L263.1,238.4L261.7,238.5L259.0,237.2L256.5,238.1L256.0,237.5L257.3,233.7L254.6,233.1L253.8,231.5L252.8,231.3L250.7,232.3L250.6,236.3L245.7,236.6L243.4,235.7L241.3,236.5L240.8,232.5L239.4,229.5L240.4,228.7L240.9,225.5L238.7,224.7L238.4,223.7L241.6,221.0L238.8,218.5L239.1,215.2L240.0,214.0L239.2,212.4L240.7,210.8L238.9,207.9L237.4,207.0L235.3,208.5L234.4,207.8L234.0,208.7L233.4,208.7L228.7,206.8L229.1,204.5L230.6,204.4L229.7,197.0L230.3,193.2L229.8,191.5L230.4,191.1L231.3,186.6L233.8,186.0L235.2,181.6L236.6,182.4L236.9,181.2L237.8,181.5L239.5,182.9L240.0,179.8L241.8,176.9L244.1,179.1L245.2,179.3L247.4,176.6L249.2,179.1L249.9,177.7L251.1,177.2L254.0,178.0L254.4,176.8L255.7,176.0L256.5,173.3L257.1,173.6L257.1,173.1L255.5,172.2L255.8,171.4L253.9,169.1L254.7,168.2L254.2,167.2L258.5,164.8L259.8,165.2L263.1,164.9L266.4,161.1L266.5,159.2L264.9,158.0L264.5,156.4L266.5,156.5L266.8,157.9Z" fill="#6E4FD8" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><path d="M391.1,86.2L391.6,87.6L393.3,88.3L394.1,92.0L395.9,94.7L397.5,94.5L398.5,93.4L400.2,95.5L402.9,96.1L404.4,93.9L405.5,93.6L407.1,95.7L410.9,94.1L411.7,94.8L411.9,96.3L413.9,96.1L413.2,98.1L416.1,101.1L416.4,102.7L418.0,104.8L417.5,107.4L416.5,108.6L417.8,111.2L419.8,111.4L421.0,114.2L422.9,115.4L424.7,118.3L422.4,123.5L424.4,124.3L426.0,123.7L426.6,122.8L427.5,123.1L428.5,122.9L428.8,123.2L427.7,123.9L427.9,125.4L431.0,129.2L432.1,129.0L433.7,132.2L432.6,134.6L429.8,136.7L428.3,143.5L427.9,143.9L426.9,143.0L426.3,144.5L423.4,147.0L421.4,146.7L418.9,145.3L417.5,143.1L415.3,143.5L413.1,141.1L410.2,142.3L409.8,144.5L408.3,146.4L408.6,149.1L408.1,151.5L410.7,158.0L404.5,162.8L401.9,166.8L400.2,167.9L400.6,172.3L397.7,174.9L398.2,177.2L396.5,180.3L400.6,184.4L399.8,185.5L399.7,187.6L398.1,190.2L398.9,192.6L398.6,194.7L397.1,194.5L395.2,195.4L392.5,195.3L391.0,194.2L390.0,192.3L390.5,191.0L389.5,189.0L387.3,189.2L382.8,186.2L381.5,186.4L380.6,185.4L378.2,185.6L378.1,182.8L375.1,183.9L374.5,182.1L373.2,181.5L371.1,182.5L368.6,182.6L366.8,183.8L365.8,183.0L364.5,179.2L362.0,177.1L360.1,177.7L357.9,176.5L359.3,173.2L358.5,171.5L359.1,168.0L357.6,164.7L357.8,163.7L356.4,162.6L356.3,161.1L354.9,157.9L352.8,155.1L355.0,150.3L354.8,147.9L357.7,147.3L358.7,146.1L361.3,145.1L359.5,143.1L360.3,141.8L360.0,140.5L363.0,138.5L362.6,136.9L363.1,133.9L365.3,132.2L366.2,130.2L365.7,128.4L364.9,127.9L365.3,126.5L368.2,125.0L367.9,115.4L369.5,115.4L372.8,114.1L372.0,112.8L371.7,110.2L372.2,108.1L371.4,106.7L372.6,104.0L370.7,101.4L371.0,98.8L370.2,97.9L370.2,96.3L370.6,95.4L372.0,94.5L372.6,93.1L375.0,92.4L374.3,86.9L375.3,85.0L376.5,84.0L376.9,84.5L377.9,83.7L379.5,84.2L383.5,87.7L384.8,86.2L386.2,85.9L387.6,83.8L390.9,81.9L391.6,84.4L391.1,86.2Z" fill="#9C86E6" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/><text x="199.8" y="242.4" text-anchor="middle" class="mapnm" fill="#FFFFFF">고창군</text><text x="199.8" y="252.4" text-anchor="middle" class="mapv" fill="#FFFFFF">41.7</text><text x="236.3" y="105.6" text-anchor="middle" class="mapnm" fill="#16131F">군산시</text><text x="236.3" y="115.6" text-anchor="middle" class="mapv" fill="#16131F">16.7</text><text x="272.1" y="144.9" text-anchor="middle" class="mapnm" fill="#FFFFFF">김제시</text><text x="272.1" y="154.9" text-anchor="middle" class="mapv" fill="#FFFFFF">37.5</text><text x="401.1" y="245.4" text-anchor="middle" class="mapnm" fill="#FFFFFF">남원시</text><text x="401.1" y="255.4" text-anchor="middle" class="mapv" fill="#FFFFFF">34.6</text><text x="454.5" y="108.4" text-anchor="middle" class="mapnm" fill="#FFFFFF">무주군</text><text x="454.5" y="118.4" text-anchor="middle" class="mapv" fill="#FFFFFF">33.3</text><text x="226.2" y="172.3" text-anchor="middle" class="mapnm" fill="#FFFFFF">부안군</text><text x="226.2" y="182.3" text-anchor="middle" class="mapv" fill="#FFFFFF">38.5</text><text x="331.5" y="246.0" text-anchor="middle" class="mapnm" fill="#16131F">순창군</text><text x="331.5" y="256.0" text-anchor="middle" class="mapv" fill="#16131F">30.6</text><text x="348.1" y="122.2" text-anchor="middle" class="mapnm" fill="#16131F">완주군</text><text x="348.1" y="132.2" text-anchor="middle" class="mapv" fill="#16131F">20.7</text><text x="294.2" y="81.8" text-anchor="middle" class="mapnm" fill="#16131F">익산시</text><text x="294.2" y="91.8" text-anchor="middle" class="mapv" fill="#16131F">21.7</text><text x="351.6" y="193.7" text-anchor="middle" class="mapnm" fill="#FFFFFF">임실군</text><text x="351.6" y="203.7" text-anchor="middle" class="mapv" fill="#FFFFFF">36.4</text><text x="416.7" y="184.0" text-anchor="middle" class="mapnm" fill="#FFFFFF">장수군</text><text x="416.7" y="194.0" text-anchor="middle" class="mapv" fill="#FFFFFF">39.9</text><text x="326.7" y="138.4" text-anchor="middle" class="mapnm" fill="#16131F">전주시</text><text x="326.7" y="148.4" text-anchor="middle" class="mapv" fill="#16131F">7.9</text><text x="272.2" y="196.2" text-anchor="middle" class="mapnm" fill="#FFFFFF">정읍시</text><text x="272.2" y="206.2" text-anchor="middle" class="mapv" fill="#FFFFFF">32.2</text><text x="395.3" y="137.5" text-anchor="middle" class="mapnm" fill="#16131F">진안군</text><text x="395.3" y="147.5" text-anchor="middle" class="mapv" fill="#16131F">31.9</text></svg></div>
+   <div style="font-size:13px;color:#8C89A0">원본 HTML에 포함된 시군 경계와 기본 시나리오 값으로 다시 그림. 구간: 15 / 25 / 32 / 37</div></div>
+ <div style="display:flex;flex-direction:column;gap:16px">
+  <div class="card" style="padding:20px 24px"><div class="lbl">Question</div><div style="font-size:19px;font-weight:600;margin-top:6px;line-height:1.45">영업점이 줄어드는 농산촌, 65세 이상 모바일뱅킹 이용률은 27.8%. 고위험군 63,017명의 대면 금융 접근을 어떻게 지킬까?</div></div>
+  <div class="card" style="padding:20px 24px"><div class="lbl">Method</div>
+   <div style="display:flex;flex-direction:column;gap:10px;margin-top:10px;font-size:16px">
+    <div style="display:flex;gap:12px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+  <path d="M15 5.764v15" />
+  <path d="M9 3.236v15" />
+</svg><span><b>6,485개 격자</b>로 전북 전역을 나눔</span></div>
+    <div style="display:flex;gap:12px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
+  <circle cx="18" cy="19" r="3" />
+  <circle cx="6" cy="5" r="3" />
+</svg><span><b>OSRM</b> 실도로 주행시간 산출</span></div>
+    <div style="display:flex;gap:12px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg><span><b>MCLP</b> 최대 커버리지 입지 최적화</span></div>
+    <div style="display:flex;gap:12px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 6a9 9 0 0 0-9 9V3" />
+  <circle cx="18" cy="6" r="3" />
+  <circle cx="6" cy="18" r="3" />
+</svg><span><b>36개 시나리오</b>, 민감도 분석 12회</span></div></div></div>
+  <div class="card" style="padding:20px 24px;background:#F3F0FD;border-color:#D9D4F2"><div class="lbl">Insight</div>
+   <div style="font-size:17px;margin-top:6px;line-height:1.5">직선거리는 고창 11.8km, 무주 11.6km로 비슷하지만 실도로로는 <b style="color:#5F3BD1">무주가 20.1분으로 전북 최장</b>. 거리 대신 시간으로 봐야 하는 이유입니다.</div></div>
+ </div>
+</div>
+<div class="use" style="background:#fff;border:1.5px solid #E7E7E7;color:#16131F"><div class="use-badge" style="background:#5F3BD1;color:#fff"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#fff"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+</svg><b>Method</b></div>
+<div class="use-tx" style="font-size:17px">격자 분석 · OSRM 실도로 라우팅 · MCLP 최적화 · 시나리오 · 민감도 분석 · SVG 지도 기반 단일 HTML 대시보드 (분석 코드 원본 <span class="chk">[확인 필요]</span>)</div></div>
+</section><section class="page"><div class="hdr"><span class="lab">Project 03 · 전북 금융사막</span><span class="pg">Page 10</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">Project 03</span>결과와 성과 · 2/2</span>
+<h1>폐점은 받아들이되 접근은 지킵니다: <em>연 85억 절감, 접근율 97.0%</em></h1></div>
+<div class="body" style="display:grid;grid-template-columns:1000px 1fr;gap:36px">
+ <div style="display:flex;flex-direction:column;gap:16px">
+  <div class="card" style="padding:16px 22px"><div class="lbl">채널 시나리오 비교 · 출처 COST_CYCLE_DATA</div>
+  <table class="sc" style="margin-top:2px"><thead><tr><th>시나리오</th><th>은행</th><th>대리업</th><th>이동점포</th><th>연간비용(억)</th><th>절감(억)</th><th>15분 접근율</th><th>커버 변화(명)</th></tr></thead><tbody><tr class=""><td style="font-family:Pretendard">① AS-IS (현재 유지)</td><td>177</td><td>0</td><td>0</td><td>1239.0</td><td>0.0</td><td>91.2%</td><td>+0</td></tr><tr class=""><td style="font-family:Pretendard">② 폐점만 (대책 없음)</td><td>163</td><td>0</td><td>0</td><td>1141.0</td><td>98.0</td><td>91.1%</td><td>-2,246</td></tr><tr class=""><td style="font-family:Pretendard">③ 폐점 + 대리업</td><td>163</td><td>18</td><td>0</td><td>1150.0</td><td>89.0</td><td>96.7%</td><td>+97,079</td></tr><tr class="hl"><td style="font-family:Pretendard">④ 폐점 + 대리업 + 이동점포</td><td>163</td><td>18</td><td>1</td><td>1154.0</td><td>85.0</td><td>97.0%</td><td>+102,387</td></tr></tbody></table></div>
+  <div class="card" style="flex:1;padding:16px 22px"><div class="lbl">우체국 대리업 단계 승격 시 미커버 인구 (낮을수록 좋음) · 2026Q2 ~ 2030Q2</div>
+  <div style="margin-top:6px"><svg viewBox="0 0 900 250" width="900" height="250"><line x1="60" x2="740" y1="216.0" y2="216.0" class="grid"/><text x="50" y="221.0" text-anchor="end" class="ax">0만</text><line x1="60" x2="740" y1="165.5" y2="165.5" class="grid"/><text x="50" y="170.5" text-anchor="end" class="ax">5만</text><line x1="60" x2="740" y1="115.0" y2="115.0" class="grid"/><text x="50" y="120.0" text-anchor="end" class="ax">10만</text><line x1="60" x2="740" y1="64.5" y2="64.5" class="grid"/><text x="50" y="69.5" text-anchor="end" class="ax">15만</text><line x1="60" x2="740" y1="14.0" y2="14.0" class="grid"/><text x="50" y="19.0" text-anchor="end" class="ax">20만</text><polyline points="60.0,141.4 102.5,139.8 145.0,131.9 187.5,121.8 230.0,121.8 272.5,121.8 315.0,108.8 357.5,108.7 400.0,97.2 442.5,97.0 485.0,77.3 527.5,77.3 570.0,77.3 612.5,73.0 655.0,73.0 697.5,73.0 740.0,38.6" fill="none" stroke="#A7A3B8" stroke-width="2.5" stroke-dasharray="6 5" stroke-linejoin="round"/><polyline points="60.0,141.4 102.5,139.8 145.0,137.3 187.5,132.5 230.0,135.8 272.5,147.0 315.0,134.0 357.5,133.9 400.0,135.1 442.5,134.9 485.0,127.2 527.5,127.2 570.0,146.8 612.5,142.5 655.0,142.5 697.5,147.2 740.0,113.2" fill="none" stroke="#5F3BD1" stroke-width="2.5" stroke-dasharray="" stroke-linejoin="round"/><text x="60.0" y="238" text-anchor="middle" class="ax">2026</text><text x="230.0" y="238" text-anchor="middle" class="ax">2027</text><text x="400.0" y="238" text-anchor="middle" class="ax">2028</text><text x="570.0" y="238" text-anchor="middle" class="ax">2029</text><text x="740.0" y="238" text-anchor="middle" class="ax">2030</text><text x="750.0" y="43.6" class="ax">승격 없음 17.6만</text><text x="750.0" y="118.2" class="ax strong">동적 승격 10.2만</text></svg></div></div>
+ </div>
+ <div style="display:flex;flex-direction:column;gap:16px">
+  <div><div class="shot"><div class="bar"><i></i><i></i><i></i><span>전북 금융사막 동적 대응 시스템</span></div><img src="assets/fin_top.jpg" style="height:300px;object-fit:cover;object-position:top"></div><div class="cap">실제 구현 화면 · 단일 HTML 대시보드</div></div>
+  <div class="card" style="padding:18px 22px;display:flex;gap:16px;align-items:center;background:#F3F0FD;border-color:#D9D4F2"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="40"
+  height="40"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+  <circle cx="12" cy="8" r="6" />
+</svg>
+   <div><div style="font-size:17px;font-weight:700">2026 제4회 전북 청년 AI · 빅데이터 대회 우리은행장상</div><div class="t sm muted">2026.11 · 내 역할 <span class="chk">[확인 필요]</span></div></div></div>
+  <div class="card" style="padding:16px 22px"><div class="lbl">검증</div><div class="t sm" style="margin-top:4px">가중치 · 정규화 · 공급점 정의를 바꾼 민감도 분석 12회 중 <b>11회에서 고창군 1위</b>. 우선순위가 가정에 흔들리지 않음을 확인했습니다.</div></div>
+ </div>
+</div>
+<div class="use"><div class="use-badge"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
+  <path d="M7 14h.01" />
+  <path d="M17 14h.01" />
+  <rect width="18" height="8" x="3" y="10" rx="2" />
+  <path d="M5 18v2" />
+  <path d="M19 18v2" />
+</svg><b>활용</b></div><div class="use-tx"><span class="use-k">현대오토에버에서 이렇게 쓰겠습니다</span>내비게이션 · 지도 사업의 경로 데이터로 '얼마나 걸리는가'를 기준 삼아, 거점 위치와 서비스 범위를 설계하는 위치 기반 서비스에 쓰겠습니다.</div></div>
+</section><section class="page"><div class="hdr"><span class="lab">Project 04 · 카본팜</span><span class="pg">Page 11</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">Project 04</span>카본팜 CarbonFarm · 작물 탄소흡수량 실검증 · 자동인증 플랫폼</span>
+<h1>공공데이터 6종으로, 농가 탄소흡수량을 <em>필지 단위로 계산</em>합니다</h1></div>
+<div class="body" style="display:grid;grid-template-columns:440px 560px 1fr;gap:32px">
+ <div style="display:flex;flex-direction:column;gap:14px">
+  <div class="lbl">Question</div>
+  <div class="card kpi" style="padding:18px 22px"><div class="num" style="font-size:52px">0.3<small>% 미만</small></div><div class="k">저탄소 인증을 받은 농가 비율</div></div>
+  <div class="card kpi" style="padding:18px 22px"><div class="num" style="font-size:52px">200<small>만원 · 3개월</small></div><div class="k">인증 1건당 평균 비용과 기간</div></div>
+  <div class="card" style="padding:16px 22px"><div class="t sm">통계계수(IPCC) 방식은 필지마다 다른 생육을 반영하지 못합니다. ESG 공시와 Scope 3 요구는 커지는데 근거 데이터가 없습니다.</div></div>
+ </div>
+ <div style="display:flex;flex-direction:column;gap:12px">
+  <div class="lbl">Data → Model</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><div class="node" style="padding:12px 14px;display:flex;gap:12px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 2v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="M20 12h2" />
+  <path d="m19.07 4.93-1.41 1.41" />
+  <path d="M15.947 12.65a4 4 0 0 0-5.925-4.128" />
+  <path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6" />
+</svg><div><div class="nt" style="font-size:15px;margin:0">팜맵 농업기상 API</div><div class="nd" style="margin:0;font-size:13px">농정원</div></div></div><div class="node" style="padding:12px 14px;display:flex;gap:12px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" />
+  <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" />
+  <path d="M5 21h14" />
+</svg><div><div class="nt" style="font-size:15px;margin:0">팜맵 토양검정 API</div><div class="nd" style="margin:0;font-size:13px">농정원</div></div></div><div class="node" style="padding:12px 14px;display:flex;gap:12px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+  <path d="M15 5.764v15" />
+  <path d="M9 3.236v15" />
+</svg><div><div class="nt" style="font-size:15px;margin:0">팜맵 공간정보 · 전북</div><div class="nd" style="margin:0;font-size:13px">농정원</div></div></div><div class="node" style="padding:12px 14px;display:flex;gap:12px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m13.5 6.5-3.148-3.148a1.205 1.205 0 0 0-1.704 0L6.352 5.648a1.205 1.205 0 0 0 0 1.704L9.5 10.5" />
+  <path d="M16.5 7.5 19 5" />
+  <path d="m17.5 10.5 3.148 3.148a1.205 1.205 0 0 1 0 1.704l-2.296 2.296a1.205 1.205 0 0 1-1.704 0L13.5 14.5" />
+  <path d="M9 21a6 6 0 0 0-6-6" />
+  <path d="M9.352 10.648a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l4.296-4.296a1.205 1.205 0 0 0 0-1.704l-2.296-2.296a1.205 1.205 0 0 0-1.704 0z" />
+</svg><div><div class="nt" style="font-size:15px;margin:0">탄소공간지도</div><div class="nd" style="margin:0;font-size:13px">국토교통부</div></div></div><div class="node" style="padding:12px 14px;display:flex;gap:12px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="m19 9-5 5-4-4-3 3" />
+</svg><div><div class="nt" style="font-size:15px;margin:0">배출권 시세</div><div class="nd" style="margin:0;font-size:13px">금융위원회</div></div></div><div class="node" style="padding:12px 14px;display:flex;gap:12px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" />
+  <path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" />
+</svg><div><div class="nt" style="font-size:15px;margin:0">국가 온실가스 인벤토리</div><div class="nd" style="margin:0;font-size:13px">온실가스종합정보센터</div></div></div></div>
+  <div style="display:flex;justify-content:center;color:#5F3BD1"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v14" />
+  <path d="m19 12-7 7-7-7" />
+</svg></div>
+  <div class="node acc fixed" style="padding:14px 18px"><div class="nt" style="margin:0">PINN · 물리정보신경망</div><div class="nd">작물 생장 방정식을 손실함수에 넣어 포장 단위 일별 흡수량 추정, 작물흡수와 토양고정을 분리</div></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+   <div class="node" style="padding:12px 16px"><div class="nt" style="margin:0;font-size:15px">YOLOv8 + SAM</div><div class="nd" style="font-size:13px">위성영상 필지 단위 작물 구분</div></div>
+   <div class="node" style="padding:12px 16px"><div class="nt" style="margin:0;font-size:15px">RAG + LLM</div><div class="nd" style="font-size:13px">인증 신청서 자동 작성</div></div></div>
+ </div>
+ <div style="display:flex;flex-direction:column;gap:14px">
+  <div class="shot"><div class="bar"><i></i><i></i><i></i><span>CarbonFarm · 탄소흡수 진단</span></div><img src="assets/cf_popup.jpg" style="height:250px;object-fit:cover;object-position:top"></div>
+  <div class="card" style="padding:16px 20px"><div class="lbl">시연 필지 진단값 · 총 1.358 tCO₂</div><div style="margin-top:10px"><svg viewBox="0 0 560 44" width="560" height="44"><rect x="0" y="0" width="413.8" height="44" rx="4" fill="#5F3BD1"/><rect x="415.8" y="0" width="144.2" height="44" rx="4" fill="#9C86E6"/><text x="16" y="28" class="barlbl">작물 흡수 1.006</text><text x="428.8" y="28" class="barlbl">토양 고정 0.352</text></svg></div>
+  <div style="font-size:13px;color:#E5484D;margin-top:8px;font-weight:600">발표 자료 명시: 시연 데이터는 검증용 시뮬레이션, 공공데이터 API 연동 진행 중</div></div>
+  <div class="card" style="padding:12px 20px"><span class="t sm">내 역할 <span class="chk">[확인 필요]</span> · 관련 수상 <span class="chk">[확인 필요]</span></span></div>
+ </div>
+</div>
+<div class="use"><div class="use-badge"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
+  <path d="M7 14h.01" />
+  <path d="M17 14h.01" />
+  <rect width="18" height="8" x="3" y="10" rx="2" />
+  <path d="M5 18v2" />
+  <path d="M19 18v2" />
+</svg><b>활용</b></div><div class="use-tx"><span class="use-k">현대오토에버에서 이렇게 쓰겠습니다</span>그룹의 ESG · Scope 3 데이터처럼 여러 기관에 흩어진 공공 API를 하나의 산정 파이프라인으로 묶는 DX 과제에 쓰겠습니다.</div></div>
+</section><section class="page"><div class="hdr"><span class="lab">Field Experience</span><span class="pg">Page 12</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">현장 경험</span>카페 매니저</span>
+<h1>매장에서 배운 것: <em>데이터는 현장의 언어로 써야</em> 움직입니다</h1></div>
+<div class="body" style="top:290px">
+ <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px"><div class="card" style="padding:40px 36px"><div style="width:76px;height:76px;border-radius:50%;background:#F0EDFC;display:flex;align-items:center;justify-content:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
+  <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" />
+  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
+</svg></div>
+<div style="font-size:26px;font-weight:700;margin-top:24px">매장 운영</div><div class="t" style="margin-top:12px;font-size:18px;min-height:84px">매장 운영을 맡았습니다. 시스템을 실제로 쓰는 현장의 흐름을 이해하는 바탕이 됐습니다.</div>
+<div style="margin-top:28px;padding-top:20px;border-top:1.5px dashed #D9D4F2;display:flex;gap:10px;align-items:center;color:#5F3BD1;font-weight:600;font-size:17px"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg>IT로 옮기면 · 현업 화면의 요구사항 정리</div></div><div class="card" style="padding:40px 36px"><div style="width:76px;height:76px;border-radius:50%;background:#F0EDFC;display:flex;align-items:center;justify-content:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+  <path d="M12 22V12" />
+  <polyline points="3.29 7 12 12 20.71 7" />
+  <path d="m7.5 4.27 9 5.15" />
+</svg></div>
+<div style="font-size:26px;font-weight:700;margin-top:24px">판매 데이터 기반 재고 · 발주</div><div class="t" style="margin-top:12px;font-size:18px;min-height:84px">판매 데이터를 근거로 재고와 발주를 관리했습니다. 데이터가 현장 결정으로 이어지는 가장 작은 단위입니다.</div>
+<div style="margin-top:28px;padding-top:20px;border-top:1.5px dashed #D9D4F2;display:flex;gap:10px;align-items:center;color:#5F3BD1;font-weight:600;font-size:17px"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg>IT로 옮기면 · 수요 데이터 기반 발주 · 재고 로직</div></div><div class="card" style="padding:40px 36px"><div style="width:76px;height:76px;border-radius:50%;background:#F0EDFC;display:flex;align-items:center;justify-content:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg></div>
+<div style="font-size:26px;font-weight:700;margin-top:24px">인력 배치 · 역할 분담</div><div class="t" style="margin-top:12px;font-size:18px;min-height:84px">인력을 배치하고 역할을 나눴습니다. 팀 프로젝트의 역할 분담과 같은 문제입니다.</div>
+<div style="margin-top:28px;padding-top:20px;border-top:1.5px dashed #D9D4F2;display:flex;gap:10px;align-items:center;color:#5F3BD1;font-weight:600;font-size:17px"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg>IT로 옮기면 · 역할이 분명한 협업 구조</div></div></div>
+ <div class="card" style="margin-top:24px;display:flex;align-items:center;gap:24px;padding:20px 28px"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#E5484D"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" />
+  <path d="M12 17h.01" />
+</svg>
+ <div class="t">근무 기간, 매장 규모, 재고 · 발주 개선 수치 <span class="chk">[확인 필요]</span> · 원본 자료가 없어 요청문 내용만 사용했습니다.</div></div>
+</div>
+<div class="use"><div class="use-badge"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
+  <path d="M7 14h.01" />
+  <path d="M17 14h.01" />
+  <rect width="18" height="8" x="3" y="10" rx="2" />
+  <path d="M5 18v2" />
+  <path d="M19 18v2" />
+</svg><b>활용</b></div><div class="use-tx"><span class="use-k">현대오토에버에서 이렇게 쓰겠습니다</span>현업 시스템을 만들 때, 화면을 쓰는 매장 · 공장 · 물류 현장 사람의 하루부터 이해하고 요구사항을 정리하겠습니다.</div></div>
+</section><section class="page"><div class="hdr"><span class="lab">Awards & Activities</span><span class="pg">Page 13</span></div><div class="ftr"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div class="head"><span class="eyebrow"><span class="pill">수상 · 활동</span>대외활동 경력 파일 기준</span>
+<h1>수상 38건, 2026년에는 <em>AI · 공공데이터 대회</em>로 무게중심이 옮겨왔습니다</h1></div>
+<div class="body" style="top:270px">
+ <div class="card" style="padding:34px 32px;min-height:520px;display:flex;flex-direction:column;justify-content:space-between"><div style="display:flex;gap:28px"><div style="flex:1;display:flex;flex-direction:column;gap:10px;min-width:0">
+<div style="display:flex;align-items:baseline;gap:10px"><span class="en" style="font-size:36px;font-weight:800;color:#16131F">2020</span><span style="font-size:14px;color:#6B6880;font-weight:600">수상 1건</span></div>
+<div style="height:3px;background:#C9C2EE;border-radius:2px;position:relative"><span style="position:absolute;left:0;top:-6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid #5F3BD1"></span></div>
+<div style="display:flex;flex-direction:column;gap:8px;margin-top:6px"><div style="font-size:16px;color:#3B3850;line-height:1.45">· LINC+ 미래 상상대회</div></div></div><div style="flex:1;display:flex;flex-direction:column;gap:10px;min-width:0">
+<div style="display:flex;align-items:baseline;gap:10px"><span class="en" style="font-size:36px;font-weight:800;color:#16131F">2021</span><span style="font-size:14px;color:#6B6880;font-weight:600">수상 5건</span></div>
+<div style="height:3px;background:#C9C2EE;border-radius:2px;position:relative"><span style="position:absolute;left:0;top:-6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid #5F3BD1"></span></div>
+<div style="display:flex;flex-direction:column;gap:8px;margin-top:6px"><div style="font-size:16px;color:#3B3850;line-height:1.45">· LINC+ 홍보 콘텐츠 경진대회</div><div style="font-size:16px;color:#3B3850;line-height:1.45">· 전북청년허브센터 홍보 영상</div><div style="font-size:16px;color:#3B3850;line-height:1.45">· 경상북도 관광 기념품</div></div></div><div style="flex:1;display:flex;flex-direction:column;gap:10px;min-width:0">
+<div style="display:flex;align-items:baseline;gap:10px"><span class="en" style="font-size:36px;font-weight:800;color:#16131F">2022</span><span style="font-size:14px;color:#6B6880;font-weight:600">수상 4건</span></div>
+<div style="height:3px;background:#C9C2EE;border-radius:2px;position:relative"><span style="position:absolute;left:0;top:-6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid #5F3BD1"></span></div>
+<div style="display:flex;flex-direction:column;gap:8px;margin-top:6px"><div style="background:#5F3BD1;color:#fff;border-radius:8px;padding:12px 14px;font-size:16px;font-weight:600;line-height:1.4">KAGG 제1회 디지털 전환 융합 공모전 아이디어 수상</div><div style="font-size:16px;color:#3B3850;line-height:1.45">· 산학협력 EXPO 홍보영상 우수상</div><div style="font-size:16px;color:#3B3850;line-height:1.45">· 김제시 참빛아이디어</div></div></div><div style="flex:1;display:flex;flex-direction:column;gap:10px;min-width:0">
+<div style="display:flex;align-items:baseline;gap:10px"><span class="en" style="font-size:36px;font-weight:800;color:#16131F">2024</span><span style="font-size:14px;color:#6B6880;font-weight:600">수상 1건</span></div>
+<div style="height:3px;background:#C9C2EE;border-radius:2px;position:relative"><span style="position:absolute;left:0;top:-6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid #5F3BD1"></span></div>
+<div style="display:flex;flex-direction:column;gap:8px;margin-top:6px"><div style="background:#5F3BD1;color:#fff;border-radius:8px;padding:12px 14px;font-size:16px;font-weight:600;line-height:1.4">전북대 마이비전 연합 창업캠프 아이디어 경진대회 최우수상</div></div></div><div style="flex:1.6;display:flex;flex-direction:column;gap:10px;min-width:0">
+<div style="display:flex;align-items:baseline;gap:10px"><span class="en" style="font-size:36px;font-weight:800;color:#16131F">2025</span><span style="font-size:14px;color:#6B6880;font-weight:600">수상 17건</span></div>
+<div style="height:3px;background:#5F3BD1;border-radius:2px;position:relative"><span style="position:absolute;left:0;top:-6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid #5F3BD1"></span></div>
+<div style="display:flex;flex-direction:column;gap:8px;margin-top:6px"><div style="background:#5F3BD1;color:#fff;border-radius:8px;padding:12px 14px;font-size:16px;font-weight:600;line-height:1.4">학사지원 멘토링 최우수상 (총장상, 2025학년도)</div><div style="background:#5F3BD1;color:#fff;border-radius:8px;padding:12px 14px;font-size:16px;font-weight:600;line-height:1.4">식약처 아이디어 해커톤 수상</div><div style="font-size:16px;color:#3B3850;line-height:1.45">· 차세대 통합정보시스템 네이밍 우수상</div><div style="font-size:16px;color:#3B3850;line-height:1.45">· 충청 유니버시아드 홍보 서포터즈 최우수상</div><div style="font-size:16px;color:#3B3850;line-height:1.45">· 숏폼 · 영상 공모전 다수</div></div></div><div style="flex:1.6;display:flex;flex-direction:column;gap:10px;min-width:0">
+<div style="display:flex;align-items:baseline;gap:10px"><span class="en" style="font-size:36px;font-weight:800;color:#5F3BD1">2026</span><span style="font-size:14px;color:#6B6880;font-weight:600">수상 10건</span></div>
+<div style="height:3px;background:#5F3BD1;border-radius:2px;position:relative"><span style="position:absolute;left:0;top:-6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid #5F3BD1"></span></div>
+<div style="display:flex;flex-direction:column;gap:8px;margin-top:6px"><div style="background:#5F3BD1;color:#fff;border-radius:8px;padding:12px 14px;font-size:16px;font-weight:600;line-height:1.4">제5회 AI 공공데이터 활용 및 창업 경진대회 대상</div><div style="background:#5F3BD1;color:#fff;border-radius:8px;padding:12px 14px;font-size:16px;font-weight:600;line-height:1.4">전북 공공데이터 AI 활용 창업경진대회 최우수상</div><div style="background:#5F3BD1;color:#fff;border-radius:8px;padding:12px 14px;font-size:16px;font-weight:600;line-height:1.4">제4회 전북 청년 AI · 빅데이터 대회 우리은행장상</div><div style="background:#5F3BD1;color:#fff;border-radius:8px;padding:12px 14px;font-size:16px;font-weight:600;line-height:1.4">국제 문제해결 창의프로젝트 최우수상</div><div style="font-size:16px;color:#3B3850;line-height:1.45">· 숏폼 · 영상 공모전 최우수상 등</div></div></div></div>
+ <div style="margin-top:18px;display:flex;gap:18px;font-size:13px;color:#6B6880;align-items:center"><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#5F3BD1"></span>데이터 · AI · 창업 · 학업 관련 수상<span style="margin-left:auto">2023년은 기재된 활동 없음 · 콘텐츠 · 홍보 공모전은 대표 항목만 표기</span></div></div>
+ <div class="lbl" style="margin-top:22px">데이터 관련 활동</div>
+ <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:10px"><div class="node" style="display:flex;gap:14px;align-items:center;padding:20px 20px"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg><div><div class="nt" style="margin:0;font-size:15px">전북대 COSS 빅데이터 서포터즈</div><div class="nd" style="margin:0;font-size:13px">2025.04 ~ 2026.02, 5기 2026.04 ~ 2027.02</div></div></div><div class="node" style="display:flex;gap:14px;align-items:center;padding:20px 20px"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg><div><div class="nt" style="margin:0;font-size:15px">BIG DATA 2학기 멘토링 프로그램</div><div class="nd" style="margin:0;font-size:13px">2025 · 2026, 09 ~ 12</div></div></div><div class="node" style="display:flex;gap:14px;align-items:center;padding:20px 20px"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+  <path d="M22 10v6" />
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+</svg><div><div class="nt" style="margin:0;font-size:15px">학사지원 · 자기주도학습 멘토</div><div class="nd" style="margin:0;font-size:13px">2025.06 ~ 2026.01</div></div></div><div class="node" style="display:flex;gap:14px;align-items:center;padding:20px 20px"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#5F3BD1"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" />
+  <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" />
+  <path d="M8 6v8" />
+</svg><div><div class="nt" style="margin:0;font-size:15px">한국장학재단 공식 홍보대사 17기</div><div class="nd" style="margin:0;font-size:13px">2026.05 ~ 2026.11</div></div></div></div>
+</div>
+</section><section class="page purple" style="--bg:#5F3BD1"><div class="hdr dark"><span class="lab">Closing</span><span class="pg">Page 14</span></div><div class="ftr dark"><span>현대오토에버 인턴십 지원<br>데이터·IT 포트폴리오</span><span>비즈니스 문제를<br>IT로 번역하는 사람</span></div>
+<div style="position:absolute;left:96px;top:100px;display:flex;flex-direction:column;align-items:flex-start">
+ <div class="en" style="color:#79FF33;font-weight:700;font-size:18px">Conclusion</div>
+ <div style="display:flex;align-items:center;gap:0;margin-top:20px">
+  <div class="split" style="--bg:#5F3BD1;color:#fff;padding:18px 34px;font-size:26px;font-weight:700">현장의 문제를 듣고</div>
+  <div style="width:56px;display:flex;justify-content:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#fff"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div>
+  <div class="split" style="--bg:#5F3BD1;color:#fff;padding:18px 34px;font-size:26px;font-weight:700">데이터로 구조를 세우고</div>
+  <div style="width:56px;display:flex;justify-content:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="30"
+  height="30"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#fff"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></div>
+  <div class="split" style="--bg:#5F3BD1;color:#79FF33;padding:18px 34px;font-size:26px;font-weight:800">매일 돌아가는 IT로 만듭니다</div>
+ </div>
+</div>
+<div style="position:absolute;left:96px;right:96px;top:330px;border:1.5px solid rgba(255,255,255,.55);border-radius:28px;padding:64px 72px;display:flex;flex-direction:column;gap:46px">
+ <div class="en" style="color:#79FF33;font-weight:700;font-size:18px;margin-bottom:-12px">포부</div><div style="display:flex;gap:22px;align-items:center"><span style="flex:none;border:1.5px solid #79FF33;color:#79FF33;border-radius:999px;padding:6px 18px;font-size:16px;font-weight:600">고객 최우선</span><span style="font-size:30px;font-weight:600;line-height:1.45">그룹의 제조 · 물류 현장에서 생기는 데이터를, 현업이 바로 쓰는 시스템으로 바꾸겠습니다.</span></div><div style="display:flex;gap:22px;align-items:center"><span style="flex:none;border:1.5px solid #79FF33;color:#79FF33;border-radius:999px;padding:6px 18px;font-size:16px;font-weight:600">도전적 실행</span><span style="font-size:30px;font-weight:600;line-height:1.45">만든 시스템은 실제 데이터로 다시 검증하고, 한계까지 기록해 운영 품질을 지키겠습니다.</span></div><div style="display:flex;gap:22px;align-items:center"><span style="flex:none;border:1.5px solid #79FF33;color:#79FF33;border-radius:999px;padding:6px 18px;font-size:16px;font-weight:600">소통과 협력</span><span style="font-size:30px;font-weight:600;line-height:1.45">경영학의 시선으로 문제를 정의하고, 현업과 개발 사이의 번역가가 되겠습니다.</span></div></div>
+<div style="position:absolute;left:96px;bottom:92px;display:flex;gap:48px;font-size:18px;align-items:center">
+ <span style="display:flex;gap:10px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#79FF33"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+</svg> 이메일 <span class="chk">[확인 필요]</span></span>
+ <span style="display:flex;gap:10px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#79FF33"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+</svg> 연락처 <span class="chk">[확인 필요]</span></span>
+ <span style="display:flex;gap:10px;align-items:center"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#79FF33"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg> GitHub · 데모 링크 <span class="chk">[확인 필요]</span></span>
+</div>
+<div style="position:absolute;right:96px;bottom:84px;font-size:64px;font-weight:800;color:#79FF33;letter-spacing:-0.04em">감사합니다</div>
+</section>
+</body></html>
