@@ -1,8 +1,881 @@
 {
  "as_of": "2026-12-26",
- "generated_at": "2026-12-25T15:31:35.840156+00:00",
- "count": 5,
+ "generated_at": "2026-12-26T04:41:38.700222+00:00",
+ "count": 103,
  "events": [
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 13:31",
+   "title": "[단독]에코프로비엠, 헝가리 제재 이력 빼고 8861억 유증…투자설명서엔...",
+   "url": "https://thetracker.co.kr/View.aspx?No=4374883",
+   "disrupt": "공급 차질;제재",
+   "materials": "니켈;망간;양극;양극재;코발트",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 13:28",
+   "title": "[글로벌 리스크 예측] 이란 리알 연말 300만대 진입 확률 7%…하루 새 14...",
+   "url": "http://coinreaders.com/281316",
+   "disrupt": "",
+   "materials": "",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 13:28",
+   "title": "싱가포르가 칼 뺐다…엔비디아 칩 메가스피드 기소",
+   "url": "http://coinreaders.com/281314",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "금",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 13:18",
+   "title": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ⑥ | 잘 키운 ‘로봇 생태계’ ...",
+   "url": "https://www.hellot.net/news/article.html?no=117411",
+   "disrupt": "수출통제",
+   "materials": "반도체;선박",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 13:18",
+   "title": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ④ | AI의 정답에 ‘유통기한’...",
+   "url": "https://www.hellot.net/news/article.html?no=117409",
+   "disrupt": "생산 중단",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 13:14",
+   "title": "비트코인 4만9800달러 시험대…양자컴퓨팅 우려 완화에 반등 시도",
+   "url": "https://www.tokenpost.kr/news/cryptocurrency/460576",
+   "disrupt": "반등",
+   "materials": "",
+   "status": "CANDIDATE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 12:08",
+   "title": "트럼프 \"반도체 수출통제법안에 서명할 것\"…미중 갈등 재점화",
+   "url": "https://news.jtbc.co.kr/article/NB12334907?influxDiv=NAVER",
+   "disrupt": "수출통제",
+   "materials": "반도체;점화;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 12:00",
+   "title": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서",
+   "url": "https://www.newspim.com/news/view/20261224001115",
+   "disrupt": "수출통제",
+   "materials": "광물;반도체;지지;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 12:00",
+   "title": "[한국경제 판 바뀌었다] 호르무즈 봉쇄에 요동친 K산업…공급망 다시 짠...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=761525",
+   "disrupt": "봉쇄;불가항력",
+   "materials": "나프타;원료",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 12:00",
+   "title": "[1346호 ER커버스토리 도비라] 한국경제 판 바뀌었다",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=761937",
+   "disrupt": "봉쇄",
+   "materials": "공기;금;기관;수송;원료;원자재",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 11:50",
+   "title": "유로존 내년 물가, 에너지 충격 따라 2.5~5.5% 갈린다",
+   "url": "https://www.g-enews.com/view.php?ud=2026122611481573299a1f309431_1",
+   "disrupt": "",
+   "materials": "수송",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 11:28",
+   "title": "中인민일보, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"",
+   "url": "https://www.tfmedia.co.kr/news/article.html?no=210120",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 11:24",
+   "title": "반도체 막는 미국 vs 희토류 쥔 중국 … 무역휴전 속 패권전쟁",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/26/2026122650006.html",
+   "disrupt": "수출통제",
+   "materials": "금;반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 11:22",
+   "title": "중국 '미국 반도체법 시행되면 글로벌 경제 혼란 초래할 것'",
+   "url": "https://www.bbc.com/korean/articles/cv2ddxj3w0k7o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
+   "disrupt": "관세;수출 통제;수출통제",
+   "materials": "막대;반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 10:32",
+   "title": "[오늘의금시세] 금값시세 주간 하락에도 순매수 증가…국제금값 반등",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309713",
+   "disrupt": "반등;수출 제한",
+   "materials": "금;반도체;전자;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 10:31",
+   "title": "中, 美반도체법에 \"단호히 반격\" 거듭 경고…후폭풍에 촉각",
+   "url": "https://biz.sbs.co.kr/article_hub/20000355065?division=NAVER",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 10:30",
+   "title": "오늘의뉴스 - 전국 최강 한파에서 연말정산 절세까지",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309712",
+   "disrupt": "공급 차질",
+   "materials": "건설;공기;금;기와;반도체;항공기",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 10:16",
+   "title": "글로벌 보조금 전쟁…韓 산업지원 체계 대전환 시급",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124959",
+   "disrupt": "관세;반덤핑;상계관세;생산 중단",
+   "materials": "금;보조;알루미늄",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 10:00",
+   "title": "[주요 신문 사설](26일 조간)",
+   "url": "https://www.yna.co.kr/view/AKR20261226019500011?input=1195m",
+   "disrupt": "수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:59",
+   "title": "중국 막으려다 한국까지 겨눴다...K-반도체 덮친 '미국발 변수' [자막뉴...",
+   "url": "https://www.ytn.co.kr/_ln/0134_202612260959280758",
+   "disrupt": "수출통제",
+   "materials": "반도체;부분",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:58",
+   "title": "2027년 AI는 어디로 향하는가?…스스로 진화하는 지능, 재편되는 산업, ...",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43426",
+   "disrupt": "수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:50",
+   "title": "[위클리 PICK 3] 美 AI반도체 수출규제 강화부터 소비심리 3개월 연속 후...",
+   "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148874",
+   "disrupt": "수출통제;차단",
+   "materials": "금;기관;반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:46",
+   "title": "美 수출통제 고삐…中 반도체 굴기 가능할까",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124958",
+   "disrupt": "수출 제한;수출통제",
+   "materials": "광물;반도체;분리;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:46",
+   "title": "일본, '중국 희토류 의존' 끊기 승부수…심해 개발에 5년간 3,700억 엔 투...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=855268",
+   "disrupt": "수출통제",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:39",
+   "title": "“미·중 관계, 그 어느 때보다 강해졌다”[이주의 한마디]",
+   "url": "https://magazine.hankyung.com/business/article/202612240925b",
+   "disrupt": "관세;수출 통제;수출통제",
+   "materials": "마디;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:30",
+   "title": "금시세·금값 26일",
+   "url": "https://www.bntnews.co.kr/article/view/bnt202612260087",
+   "disrupt": "관세;수출 통제;수출통제",
+   "materials": "광물;금;반도체;유지;인공;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:30",
+   "title": "\"리튬값 바닥 통과 임박\"…내년 2분기부터 리튬주 반등 시동 기대",
+   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70281",
+   "disrupt": "반등;수출 금지",
+   "materials": "금;농축;리튬;성분;유지;정광",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:30",
+   "title": "새해부터 러 가스 완전 차단 선언한 유럽…강추위 견딜까[시사쇼]",
+   "url": "https://view.asiae.co.kr/article/2026122609165006430",
+   "disrupt": "공급 차질;공급차질;차단",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:30",
+   "title": "EU 이사회 교착에 튀르키예 맞대응…K-차·소재 공급망 긴장 커져",
+   "url": "https://www.g-enews.com/view.php?ud=2026122609251158112bd56fbc3c_1",
+   "disrupt": "공급망 안전;관세;세이프가드",
+   "materials": "전지",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:20",
+   "title": "[영상구성] 쉼없이 쏟아졌던 사건들, 2026 기억나는 순간은",
+   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261226091955hmQ",
+   "disrupt": "",
+   "materials": "화약",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:16",
+   "title": "부산 휘발유 가격 9개월만에 1700원대…조금씩 내려",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026122609142029150",
+   "disrupt": "",
+   "materials": "금;석유;선박",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:10",
+   "title": "트럼프, 대중 반도체 수출통제법 서명 방침…중국은 보복 경고",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793220",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:00",
+   "title": "에너지신산업 연평균 예산 37조원… 사업화 지원은 0.3%뿐",
+   "url": "https://www.ajunews.com/view/20261226085644811",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "광물;배터리;연료;탄소",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:00",
+   "title": "컨테이너 운임 내년 25% 하락 전망",
+   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=368029",
+   "disrupt": "",
+   "materials": "금;반도체",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 09:00",
+   "title": "박정석 해운협회장 \"AI·친환경 전환으로 해운산업 경쟁력 강화\"",
+   "url": "https://zdnet.co.kr/view/?no=20261226004358",
+   "disrupt": "봉쇄",
+   "materials": "선박;정석;탄소",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:58",
+   "title": "제논 185.6%↑…AP위성 주간 37.4% 상승",
+   "url": "http://www.kjdaily.com/article.php?aid=1798243027696351276",
+   "disrupt": "급등;수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:58",
+   "title": "영원무역홀딩스·와이지엔터 공매도 비중 1위",
+   "url": "http://www.kjdaily.com/article.php?aid=1798242965696357276",
+   "disrupt": "수출통제",
+   "materials": "금;반도체;비중",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:56",
+   "title": "[동북아 정세 브리핑·12.26] 트럼프 반도체 수출통제법 서명 방침·日 ...",
+   "url": "http://kor.theasian.asia/archives/427257",
+   "disrupt": "수출 제한;수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:39",
+   "title": "4개 정부 거친 에너지신산업, 법적 정의도 없이 표류…사업화 예산 0.3%...",
+   "url": "https://biz.heraldcorp.com/article/10980474?ref=naver",
+   "disrupt": "수출통제",
+   "materials": "광물;막대;배터리;정제",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:13",
+   "title": "아직도 모호한 '에너지신산업'…37조 예산 중 사업화 0.3%뿐",
+   "url": "https://www.yna.co.kr/view/AKR20261225056200003?input=1195m",
+   "disrupt": "수출통제",
+   "materials": "광물;막대;배터리;정제",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:06",
+   "title": "中 상무부, '美 반도체 수출통제법 강력 대응', 기술전쟁 격화",
+   "url": "https://www.newspim.com/news/view/20261226000003",
+   "disrupt": "관세;수출 통제;수출통제",
+   "materials": "광물;반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:02",
+   "title": "기름값 통제 9개월째…정유사 1조 정산엔 이의신청 없어",
+   "url": "https://news.mtn.co.kr/article/2026122414420990045",
+   "disrupt": "",
+   "materials": "선박;유지",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:02",
+   "title": "정부 통제 휘발유 수출 11월 큰 폭 증가…외국 정부 요청했나?",
+   "url": "http://www.e-platform.net/news/articleView.html?idxno=108234",
+   "disrupt": "강세;수출 제한;수출 통제;수출통제",
+   "materials": "",
+   "status": "CANDIDATE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:01",
+   "title": "[AI 선정 2026 해외 10대 뉴스] '미중 패권 경쟁' 부터 '앤트로픽 역대급...",
+   "url": "https://www.etnews.com/20261225000158",
+   "disrupt": "봉쇄",
+   "materials": "도자",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:00",
+   "title": "[미리 보는 CES 2027]②삼성·소니 떠난 센트럴홀, 中 로봇·가전이 채웠...",
+   "url": "https://view.asiae.co.kr/article/2026121709241106449",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "자석;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:00",
+   "title": "[아듀 2026] 정유업계, 호황에도 쓴웃음… 석화는 구조조정에도 불안",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004190",
+   "disrupt": "공급 차질;구조조정",
+   "materials": "나프타",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 08:00",
+   "title": "아람코 제품까지 판다…에쓰오일 유럽법인 매출 10배 뛴 이유",
+   "url": "https://economist.co.kr/article/view/ecn202612230042",
+   "disrupt": "",
+   "materials": "오일",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 07:16",
+   "title": "[월드 프리즘] \"美 재공격 땐 중동 AI 인프라 잿더미로\"…이란, 수천억 ...",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103893",
+   "disrupt": "",
+   "materials": "석유",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 07:01",
+   "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 26일)",
+   "url": "https://www.mk.co.kr/article/12243061",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "반도체;점화;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 07:00",
+   "title": "EU 하이브리드차 '하드 쿼터' 막 올랐다…현대차·기아, HEV·현지화 승부...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308853",
+   "disrupt": "수출통제;쿼터",
+   "materials": "광물",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 07:00",
+   "title": "[정대진의 촉] 역대급 실적 뒤에 숨은 환경·에너지…K-반도체, 그늘도...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308831",
+   "disrupt": "공급 차질",
+   "materials": "공정;러스터;반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 07:00",
+   "title": "삼성·LG·SK·HD현대 뭉친 'K-휴머노이드 연합'…미·중 피지컬 AI 공세...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308851",
+   "disrupt": "공급망 안전",
+   "materials": "",
+   "status": "CANDIDATE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:36",
+   "title": "[시선집중] 포스코아산TST \"반덤핑 더 강화하라\"…수요업계는 \"관세 철폐...",
+   "url": "https://www.the-today.com/news/articleView.html?idxno=95742",
+   "disrupt": "관세;반덤핑;수출 금지",
+   "materials": "강판;금;냉연;열연;철강",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:14",
+   "title": "엔비디아 AI 칩 이란까지 흘러갔다…미국 반도체 통제망 허점 드러나",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=855229",
+   "disrupt": "수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:02",
+   "title": "[베스트&워스트] 코스피, BGF 35% 급등…경영권 이슈·로봇주 강세",
+   "url": "https://www.etoday.co.kr/news/view/2665277",
+   "disrupt": "강세;급등;수출 제한;수출통제",
+   "materials": "반도체;인공;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:02",
+   "title": "조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결...",
+   "url": "https://www.kukinews.com/article/view/kuk202612220145?mtm_campaign=naver",
+   "disrupt": "공급 차질",
+   "materials": "금;나프타;석유;용기;원료",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:02",
+   "title": "총성 없는 中 첩보전… 서방 기술 노리다",
+   "url": "https://www.segye.com/newsView/20261224512528?OutUrl=naver",
+   "disrupt": "공급망 안전",
+   "materials": "기관;비중",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:01",
+   "title": "[이번주 증시는?] 5300선 문턱서 뒷걸음…산타랠리 실종된 답답한 증시",
+   "url": "https://www.fnnews.com/news/202612251502439136",
+   "disrupt": "급락;수출통제",
+   "materials": "금;반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:01",
+   "title": "군사력으로도 외교로도 못 끝낸 전쟁… 2027년 세계 정세는",
+   "url": "https://biz.chosun.com/international/international_general/2026/12/26/BZIMBHXNJJEZXMVDOQ3T6IWIPU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "disrupt": "",
+   "materials": "선박",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:00",
+   "title": "관세전쟁 멈췄지만 반도체 전쟁 계속…'삼전닉스' 주가 불확실성 여전",
+   "url": "https://www.news1.kr/finance/general-stock/6398821",
+   "disrupt": "관세;수출통제;재개",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:00",
+   "title": "가발에서 로봇까지, 모든 것을 만드는 중국 제조업 [PADO]",
+   "url": "https://www.mt.co.kr/world/2026/12/26/2026122522463327041",
+   "disrupt": "수출 제한",
+   "materials": "광물;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:00",
+   "title": "中·日 갈등 내년에도 계속된다…시험대 오른 이재명 정부 실용외교",
+   "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6398763",
+   "disrupt": "",
+   "materials": "",
+   "status": "NONE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 06:00",
+   "title": "인도 공장 사고에 화들짝…원료의약품 자급도 28%의 씁쓸한 자화상",
+   "url": "https://www.pharmstoday.com/news/articleView.html?idxno=541440",
+   "disrupt": "수출통제",
+   "materials": "원료;의약품",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 05:22",
+   "title": "엔비디아 GPU 담보 채권, 연 10억 달러 재판매 시장이 떠받치기엔 작다",
+   "url": "https://www.wikitree.co.kr/articles/1186478",
+   "disrupt": "수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 04:58",
+   "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”",
+   "url": "https://www.ddaily.co.kr/page/view/2026122604570996849",
+   "disrupt": "수출통제",
+   "materials": "반도체;유지;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 04:34",
+   "title": "[단독]에코프로비엠, 헝가리 제재 이력 빼고 8861억 유증…투자설명서엔 '해당사항 없음' - 더트래커",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4TVNwNjE2UXJwdjM4cmdEbzBfTU92ZVNOZUlMc2pNcXlISjlTZmhDUDBsUlBfREotTnU5ZnB1WkFrbi0tWkhYQTBNckNaNy1IcDQwUmY5ZTI?oc=5",
+   "disrupt": "생산 중단;제재",
+   "materials": "니켈;래커;코발트",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 04:10",
+   "title": "여수시, 한국바스프 본사 찾아 반도체 소재산업 육성·기업 지원 논의 > 뉴스 - 더코리아",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VWEhOSmNmbUc0cUczZjRfTzVTZ3Z2T0pzaUJsb3lXdG81WUZEV3dYZHZpSHI4N2VHTWdDclIzRER3WTM5cEdDTWlSbw?oc=5",
+   "disrupt": "공급 차질",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 04:07",
+   "title": "트럼프 “‘대중 반도체 수출통제법’ 서명할 것” … 중국은 '보복' 위...",
+   "url": "https://www.voakorea.com/a/us-trump-si-chips/8240120.html",
+   "disrupt": "export control;수출통제",
+   "materials": "광물;반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 04:06",
+   "title": "에너지 수입국들, 올해 연료비로 911조원 더 썼다",
+   "url": "https://www.fnnews.com/news/202612260257215295",
+   "disrupt": "봉쇄",
+   "materials": "연료",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 04:01",
+   "title": "싱가포르가 칼 뺐다…엔비디아 칩 메가스피드 기소 - 코인리더스",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTdEk1UTc2dGxjZHhCdFdjYVpCZVpGaGhlbGhhbkJuZ3FwZk9hNXhjTDRGUnJqWEYxenJNVEtaNmFfekZsYVRUSXJn?oc=5",
+   "disrupt": "수출통제",
+   "materials": "",
+   "status": "CANDIDATE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 03:26",
+   "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ...",
+   "url": "https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "반도체;정제;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 03:19",
+   "title": "인공지능이 현실 세계에서 '규칙을 바꿀 수 있을' 것이라는 예측이 나오고 있다. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmVWcTEzQVNmUXRLSWJaSFRoQU9UbG9XN0NSMEpLb0N0Z1E5UVFyMGxjekduQmFMcFd6R1FOVFZlY1JPX1BvdUhySHkwdlQtZk42dk56SW9nOVZlVzFIdnhzSVFmeUxxTVBZZVFDVmpHYWRVXzZOX2loaVFScUdqZA?oc=5",
+   "disrupt": "공급망 안전",
+   "materials": "인공",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 03:05",
+   "title": "[반도체포커스] 삼성·SK하이닉스 메모리 성능 따라 규제?…美 수출통제 뜯어보니 - 이코노미트리뷴",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWGoxZTFPbGIycG0yRUVYVVl5d2xrU0w3VndoQjZnXy1NU3FWZGxRejdJQXJMVFZPVDdsbFNiT0VDbnlsVmxhRVVtN2V2cXc3dDNqanJpOGZlRnBuZmpxNzRxY1lZT1hmcWt4Z0wtTWotNm1ZcWxB?oc=5",
+   "disrupt": "수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 03:00",
+   "title": "미국 하원, 대중국 반도체 수출 규제에 100% 만장일치 - 네이버페이 머니스토리",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wRkJPNEJJQ0JFb3V5VTJtYVhyYmZfMnp6dUJnNjZPcm1rdzBLLU05U0Z0a09QSS1TdTc3aFVfMklTOTk4UjZBR2piTFFQeXBXaV96Umhna3k?oc=5",
+   "disrupt": "수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 03:00",
+   "title": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서 - 뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrVHlYeG1zb3RSMDBHTGxIR281elhuZWJhVzR1R2x4T1FhVjlPa3R5eDFoeWJaQWtrSkFkR2NpWU1BZlczQV80T2JIX3prMVp2WGVhblA3WDlYOUI5?oc=5",
+   "disrupt": "수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 03:00",
+   "title": "[한국경제 판 바뀌었다] 호르무즈 봉쇄에 요동친 K산업…공급망 다시 짠다 - ER 이코노믹리뷰",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVnd1cmRURmNoQTRpdUFhWkZVVmdhcWlTU0dJY1JVZXlhMHp6NUZ3T09MVkMtVGRGdktyRnQ3VGpyOHhpZzJ1bE83VmhsaVVBcTJKa1E3aFMzeEdYYU01MHZBS3V5c3I1ak1aMA?oc=5",
+   "disrupt": "봉쇄",
+   "materials": "나프타",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 02:55",
+   "title": "월스트리트 투자은행들 \"금, 내년 20% 넘게 뛴다\"",
+   "url": "https://www.fnnews.com/news/202612260225460787",
+   "disrupt": "",
+   "materials": "금",
+   "status": "NONE"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 02:23",
+   "title": "미국이 반도체 수출 규제를 강화할 준비를 하고 있는 가운데, 중국은 보복 조치를 경고했다. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRldoTVZNbS1oRy0zdmdGQVkxYS1JY2o1ak5SeGdIaXY1WWxCOTBpZlR3YWc2cVhkOTVidTdFWjRWZjkyR29qeXd6THNOLWtsSXU0SFUycXctaUZ2bVFiN0N0RkU1NDNRX3dNcW4yZHg2SHpNa3dISkJpalBnZ3JsQzQyOU9KcnpKbnhtUUg5TXlQTDZ3QjMwbmtPbw?oc=5",
+   "disrupt": "수출 금지",
+   "materials": "금;반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 02:22",
+   "title": "반도체 막는 미국 vs 희토류 쥔 중국 … 무역휴전 속 패권전쟁 - 뉴데일리 경제",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56Rzk2SGNPeU5oR1E2Rm45a0Jubmk3dnJjSF9UUFp1clA3YWcxRkk4RUtXZjVlX3FSU2dqNHc0cTdaZ0hsSE5QSEJ1WmFCWXZnM01TZGdZd2k0cG56blNCcHg1cDkzcTFsVUlzWGxxS0t3Yjl0MHd2QWNXQdIBgAFBVV95cUxOU2RWMU9iWFl1UEVRQjBnRXdyeWlveFdLNThqTGUyUTYwOHZYbWR2NFI5NFIyMVFsaFg5RkQ0X0JCM3J1NGdLT1RQOTEyZFQ4X1ZwTHNzMHRZNWtvdjRHbnJMWkFiTmZIMmZHNFdVbEl2VTUwSGFEb21nLUk1NFotSw?oc=5",
+   "disrupt": "수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 02:21",
+   "title": "비중국 공급망 앞세운 OCI..반도체 소재 매출 2028년 4300억 전망 - 한국정경신문",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EX2lIbkZqNmVxRmYwME5sSVlNdU1qRWlvQUZ0OWp6WEdPdUJTeDNvRDFBU3FsSGVWSG1VSEVRTWFqM1Q2WXA2M05rbkhyQkRnc3c?oc=5",
+   "disrupt": "봉쇄",
+   "materials": "반도체;비중",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 02:08",
+   "title": "북극항로 시범운항 마치고 부산 귀환한 팬스타 아크로호 - 시사일보",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8weEVxcS1LUTc0MW5yN3JTRG1IZjdvUUJScmpxZnY4aXRSRWVJWmpUekxoUS14U2xfRV96c3B6S09MZndubFdDNFI1UGs?oc=5",
+   "disrupt": "수출통제",
+   "materials": "광물",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 01:43",
+   "title": "트럼프, 의회 압박에 ‘거부권’ 접어… 中 “무역질서 파괴 단호 대응...",
+   "url": "https://www.donga.com/news/Inter/article/all/20261226/135268479/2",
+   "disrupt": "수출 통제;수출통제;차단",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 01:42",
+   "title": "반도체 죄는 美, 희토류 쥔 中… 무역휴전 살얼음",
+   "url": "https://www.donga.com/news/Inter/article/all/20261226/135268349/2",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 01:32",
+   "title": "새해 앞두고 중동에 긴장과 불확실성 ‘여전’",
+   "url": "https://www.voakorea.com/a/us-iran/8240051.html",
+   "disrupt": "",
+   "materials": "금",
+   "status": "NONE"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 01:31",
+   "title": "베트남은 세계 해산물 수출 3위 국가입니다. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWs1TG5yZnE2RE1jS0s5TlkwZ2k0YndYM0dHU1NFYm9JQ0VXOEU0dTJmQjZlNDZyMTBqdFVNMGNSaU8zbjNLQm11WlYtNVctS2RwNlhwaGVmUzQxTEJMRUxwZFZxZVlYNkxhbElHRmZXTE1Iems5RVVza3dSZUZQeg?oc=5",
+   "disrupt": "공급 차질",
+   "materials": "원자재",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 01:30",
+   "title": "中, 美반도체법에 단호히 반격 거듭 경고…후폭풍에 촉각 - SBS Biz",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TMzdldXZYSlZhOERpWEI5Qi11SVYybWNQdXpscVVFTFdsN0JRYkNTeWlqM0JrX1JHVkZpUWt6WnJzekVKd0Z6OUlZenExRlBsM3Bv0gFYQVVfeXFMTjZsZmxnd3J3bFVTX1NLeWlUQXdCMU1FY25fWlV4Z1dJaTVZRXVFOWVSV0NXM1g5WEpWb2hXc01GdXBmQzY5cjdwOFBzZFQzSmxkRndLVzNTOQ?oc=5",
+   "disrupt": "수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 01:11",
+   "title": "트럼프 “반도체 수출통제법 서명”…중국 “단호히 반격”",
+   "url": "https://www.joongang.co.kr/article/25490910",
+   "disrupt": "수출통제",
+   "materials": "금;반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 01:01",
+   "title": "카카오페이, 동대문종합시장 4,000곳에 앱 결제·스테이블코인 추진 - 위런치",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TS3RXYUxlZkNUNDFTTVRQVzVMMi0zTVg1NUtNWDdJa0k5bWgzd1RXYlBHZjdZbGdnTFkydXlqeEtxdGNNTk50UUpLM3hDVTB6b3VMTlpZQjdsTk1ERkc1dGJCS0Y?oc=5",
+   "disrupt": "수출통제",
+   "materials": "",
+   "status": "CANDIDATE"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 01:00",
+   "title": "中, 美 반도체 수출통제법 반발… \"단호히 반격\" 경고",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3460727",
+   "disrupt": "수출 제한;수출 통제;수출통제",
+   "materials": "반도체;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 00:59",
+   "title": "중국 막으려다 한국까지 겨눴다...K-반도체 덮친 '미국발 변수' [자막뉴스] - YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1waXdZNm45U0ZHbGF1MjZoOGpxbE1NZEdQNnVacFVuM1BTMDZyNzM4WDVFTTlmZmJKcWMzWDdZSDdvT0d1bXdwR2s1azJENHpRdWlzUHBaNEFtVXk5MXc?oc=5",
+   "disrupt": "수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 00:59",
+   "title": "경북연구원 “북극항로 시대, 경북은 포항항 중심 북극권 핵심광물 개발 주목해야” - 다경뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE42VlNTUlNONmhqb0k5SGV3RVVjZ1RrSDU0Zkt1TkJXRWxUaFk0bTJhcnUwSmtURHRYeEpmaEtVUHBveFFk?oc=5",
+   "disrupt": "수출통제",
+   "materials": "광물",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 00:50",
+   "title": "[위클리 PICK 3] 美 AI반도체 수출규제 강화부터 소비심리 3개월 연속 후퇴까지 - 오피니언뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGVW4zWWw3VWIwSmtUYnREc1VjMHJmU0ZyOHRUWGJQb3lELWZ0TUoxU25yTm5ZRHk0MlFvUXdyMF9ackJnMWMtSlUybUZUNUp2T1RwcW8wcm1paF9HNy1QUG13OE4xZzBRMzZ1LVhiXzMxZw?oc=5",
+   "disrupt": "수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 00:45",
+   "title": "일본, ‘중국 희토류 의존’ 끊기 승부수…심해 개발에 5년간 3,700억 엔 투입 - 제민일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QMi0zZjl0bWpQazQ4bm91MlNDWXllb09xLWNNRmYtUnZ5TjRhN3ByVklzamNWSHdJUHdLVk5FVVNFWVREQTdpWmhYamFHU1pselF0ZnotYlg4a25ueFhMNDJQYUNDeHM?oc=5",
+   "disrupt": "수출통제",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 00:45",
+   "title": "美 수출통제 고삐…中 반도체 굴기 가능할까 - 포쓰저널",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BV3o5bFo0VjlkSGo1akM5Uzl4X09OQWh6bFVWMzQ2dzQ0ZVZoYk90RlNiRlJWN3FZRlRkbHNIMzEzTGNKTzRRNjJoc1NfVXRUcVNzUEg2SndndWhTMncwWk5YWHQ?oc=5",
+   "disrupt": "수출통제",
+   "materials": "반도체",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 00:41",
+   "title": "[이슈] 美 AI 수출통제, 클라우드·모델까지 넓힌다…트럼프 \"서명할 것\" 中 \"단호 대응\" - 위런치",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YbEJPSXN6ZThsYnhJeGZCZDNVMHZnY2J2QXFDSEV2WTdZSFZ1bnY4NW1fYlRjZUhUbTNYNTJ0UTlOTjJpTDZXc1ozc0U2QTkyQU9ON1puQWNoY21DYlZrTG1UQmQ?oc=5",
+   "disrupt": "수출통제",
+   "materials": "희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "NAVER",
+   "published": "2026-12-26 00:40",
+   "title": "하루만에 흔들린 美·中 무역 휴전",
+   "url": "https://www.chosun.com/international/us/2026/12/26/TDBZUDRYYFADVNESZ6ZXACS7KY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "disrupt": "수출 통제;수출통제",
+   "materials": "금;반도체;정제;희토;희토류",
+   "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 00:30",
+   "title": "“리튬값 바닥 통과 임박”…내년 2분기부터 리튬주 반등 시동 기대 - 뉴스로드",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yN1BYT0JjclNCVUs1ZkJXemJKOWFVcEVkQ3hhLVN4LWtLUXp5LUN2T1R1NnJvR0EzUVc1WXZIS1BpeEoxX19PNlN2MHMtYlpWT1Y4azBUYWU4WnNWLVM1bXJfQ3ZVTm56b3pV0gFvQVVfeXFMTlN3Q1ZWeklfVFNHU3NaclIwdS1saFpOZVN4Y1JnV0RETnhBZktkNDg0bmNOOVF4alNwcVh2QkFic3A3cWlOcF9NNmF0dU9LUVFTN2tCeC1aRi1ESU1CN0tWaWFrVk14RmhSM1RhMGw4?oc=5",
+   "disrupt": "반등;수출 금지",
+   "materials": "금;니켈;리튬;코발트",
+   "status": "RELEVANT"
+  },
   {
    "source": "NAVER",
    "published": "2026-12-26 00:24",
@@ -20,6 +893,15 @@
    "disrupt": "수출 금지;수출 통제;수출통제",
    "materials": "금;반도체;희토;희토류",
    "status": "RELEVANT"
+  },
+  {
+   "source": "GOOGLE",
+   "published": "2026-12-26 00:16",
+   "title": "부산 휘발유 가격 9개월만에 1700원대…조금씩 내려 - 부산일보",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96MjJqbGw4aU5JZklHX0J3a3ZBeFVVNmhVX1hzM0lWM0NwRU1Ka01zSVJfd0lLVmg5TnVCUmJHeWFrNHJCcjlPcXFRcWJ0cV8wdjZXQWJOSldxMm1OUGYxcjcwYnMyTlNCOGh3QVVyZUpoQ3RTa2F0RQ?oc=5",
+   "disrupt": "",
+   "materials": "금",
+   "status": "NONE"
   },
   {
    "source": "NAVER",
